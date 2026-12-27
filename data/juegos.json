@@ -16,7 +16,7 @@
       "images/ps1/Gran-Turismo-back.jpeg",
       "images/ps1/Gran-Turismo-side.jpeg"
     ],
-    "precio": 12.1
+    "precio": 14.89
   },
   {
     "id": 2,
@@ -53,7 +53,7 @@
       "images/ps1/Parasite_Eve_2-back-.jpeg",
       "images/ps1/Parasite_Eve_2-inside-.jpeg"
     ],
-    "precio": 61.38
+    "precio": 64.41
   },
   {
     "id": 4,
@@ -72,7 +72,7 @@
       "images/ps1/Time_Crisis-back-.jpeg",
       "images/ps1/Time_Crisis-side-.jpeg"
     ],
-    "precio": 8.79
+    "precio": 11.91
   },
   {
     "id": 5,
@@ -114,7 +114,7 @@
   },
   {
     "id": 7,
-    "titulo": "Spyro 2",
+    "titulo": "Spyro 2 Gateway to Glimmer",
     "plataforma": "PlayStation",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -128,7 +128,7 @@
       "images/ps1/Spyro_2-inside-.jpeg",
       "images/ps1/Spyro_2-back-.jpeg"
     ],
-    "precio": 0.0
+    "precio": 19.7
   },
   {
     "id": 8,
@@ -146,11 +146,11 @@
       "images/ps1/Point_Bank-inside-.jpeg",
       "images/ps1/Point_Bank-back.jpeg"
     ],
-    "precio": 20.84
+    "precio": 20.76
   },
   {
     "id": 9,
-    "titulo": "Xmen 2 Mutant Academy",
+    "titulo": "X-men Mutant Academy 2",
     "plataforma": "PlayStation",
     "prestadoA": "",
     "estado_filtro": "Abandonado",
@@ -165,7 +165,7 @@
       "images/ps1/Xmen_2-back-.jpeg",
       "images/ps1/Xmen_2-side-.jpeg"
     ],
-    "precio": 0.0
+    "precio": 11.08
   },
   {
     "id": 10,
@@ -186,7 +186,7 @@
   },
   {
     "id": 11,
-    "titulo": "Soulblade",
+    "titulo": "Soul Blade",
     "plataforma": "PlayStation",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -201,7 +201,7 @@
       "images/ps1/Soulblade-back-.jpeg",
       "images/ps1/Soulblade-side-.jpeg"
     ],
-    "precio": 22.04
+    "precio": 22.03
   },
   {
     "id": 12,
@@ -221,7 +221,7 @@
       "images/ps1/FFVII-back.jpeg",
       "images/ps1/FFVII-side.jpeg"
     ],
-    "precio": 20.07
+    "precio": 23.49
   },
   {
     "id": 13,
@@ -278,7 +278,7 @@
       "images/ps1/FFIX-back.jpeg",
       "images/ps1/FFIX-side.jpeg"
     ],
-    "precio": 25.51
+    "precio": 31.25
   },
   {
     "id": 16,
@@ -296,7 +296,7 @@
       "images/ps1/FF_Anthology-inside.jpeg",
       "images/ps1/FF_Anthology-back.jpeg"
     ],
-    "precio": 31.18
+    "precio": 28.32
   },
   {
     "id": 17,
@@ -314,11 +314,11 @@
       "images/ps1/FF_Origins-inside.jpeg",
       "images/ps1/FF_Origins-back.jpeg"
     ],
-    "precio": 44.25
+    "precio": 49.0
   },
   {
     "id": 18,
-    "titulo": "Everybodys Golf 2",
+    "titulo": "Everybody's Golf 2",
     "plataforma": "PlayStation",
     "prestadoA": "",
     "estado_filtro": "Abandonado",
@@ -331,11 +331,11 @@
       "images/ps1/Everybodys_golf2.jpeg",
       "images/ps1/Everybodys_golf2-inside.jpeg"
     ],
-    "precio": 0.0
+    "precio": 10.0
   },
   {
     "id": 19,
-    "titulo": "Tomb Raider 3",
+    "titulo": "Tomb Raider III",
     "plataforma": "PlayStation",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -354,7 +354,7 @@
   },
   {
     "id": 20,
-    "titulo": "Tomb Raider 2",
+    "titulo": "Tomb Raider II",
     "plataforma": "PlayStation",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -388,7 +388,7 @@
       "images/ps1/tombraider-back.jpeg",
       "images/ps1/tombraider-side.jpeg"
     ],
-    "precio": 7.51
+    "precio": 6.04
   },
   {
     "id": 101,
@@ -410,7 +410,7 @@
   },
   {
     "id": 102,
-    "titulo": "18 Eigteen Wheeler",
+    "titulo": "18 Wheeler American Pro Trucker",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -424,11 +424,11 @@
       "images/ps2/Eigteen_wheeler-inside.jpeg",
       "images/ps2/Eigteen_wheeler-back.jpeg"
     ],
-    "precio": 0.0
+    "precio": 4.65
   },
   {
     "id": 103,
-    "titulo": "Call of Duty World at War",
+    "titulo": "Call of Duty World at War Final Fronts",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -441,11 +441,11 @@
       "images/ps2/CAll_of_Duty_World_at_War.jpg",
       "images/ps2/CAll_of_Duty_World_at_War-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 9.83
   },
   {
     "id": 104,
-    "titulo": "Crash Bandicoot Wrath Cortex",
+    "titulo": "Crash Bandicoot The Wrath of Cortex",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -459,11 +459,11 @@
       "images/ps2/Crash_Bandicoot_wrath_cortex-inside.JPEG",
       "images/ps2/Crash_Bandicoot_wrath_cortex-back.JPEG"
     ],
-    "precio": 8.11
+    "precio": 7.76
   },
   {
     "id": 105,
-    "titulo": "Crash Guerra al Coco Maniaco",
+    "titulo": "Crash Mind Over Mutant",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -477,7 +477,7 @@
       "images/ps2/Crash_guerra_coco_maniaco-inside.JPEG",
       "images/ps2/Crash_guerra_coco_maniaco-back.JPEG"
     ],
-    "precio": 22.9
+    "precio": 22.77
   },
   {
     "id": 106,
@@ -495,7 +495,7 @@
       "images/ps2/Crazy_taxi-inside.JPEG",
       "images/ps2/Crazy_taxi-back.JPEG"
     ],
-    "precio": 13.56
+    "precio": 8.55
   },
   {
     "id": 107,
@@ -531,11 +531,11 @@
       "images/ps2/Devil_May_cry-inside.JPEG",
       "images/ps2/Devil_May_cry-back.JPEG"
     ],
-    "precio": 16.68
+    "precio": 18.35
   },
   {
     "id": 109,
-    "titulo": "Dogs Life",
+    "titulo": "Dog's Life",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -549,11 +549,11 @@
       "images/ps2/Dogs_life-INSIDE.JPEG",
       "images/ps2/Dogs_life-BACK.JPEG"
     ],
-    "precio": 0.0
+    "precio": 5.0
   },
   {
     "id": 110,
-    "titulo": "Evil Twin",
+    "titulo": "Evil Twin: Cyprien's Chronicles",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Pendiente",
@@ -567,7 +567,7 @@
       "images/ps2/Evil_Twin-inside.JPEG",
       "images/ps2/Evil_Twin-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 15.0
   },
   {
     "id": 111,
@@ -639,7 +639,7 @@
       "images/ps2/FFX-inside.JPEG",
       "images/ps2/FFX-back.JPEG"
     ],
-    "precio": 10.7
+    "precio": 10.52
   },
   {
     "id": 115,
@@ -657,7 +657,7 @@
       "images/ps2/FFX2-inside.JPEG",
       "images/ps2/FFX2-back.JPEG"
     ],
-    "precio": 3.64
+    "precio": 9.0
   },
   {
     "id": 116,
@@ -679,7 +679,7 @@
   },
   {
     "id": 117,
-    "titulo": "GRU Mi Villano Favorito",
+    "titulo": "Despicable Me",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Abandonado",
@@ -693,7 +693,7 @@
       "images/ps2/gru-inside.JPEG",
       "images/ps2/gru-back.JPEG"
     ],
-    "precio": 47.92
+    "precio": 47.83
   },
   {
     "id": 118,
@@ -711,7 +711,7 @@
       "images/ps2/GT3-inside.JPEG",
       "images/ps2/GT3-back.JPEG"
     ],
-    "precio": 4.98
+    "precio": 4.19
   },
   {
     "id": 119,
@@ -729,11 +729,11 @@
       "images/ps2/GT4-inside.JPEG",
       "images/ps2/GT4-back.JPEG"
     ],
-    "precio": 7.08
+    "precio": 13.79
   },
   {
     "id": 120,
-    "titulo": "GTA San Andreas",
+    "titulo": "Grand Theft Auto San Andreas",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -747,7 +747,7 @@
       "images/ps2/GTA-inside.JPEG",
       "images/ps2/GTA-back.JPEG"
     ],
-    "precio": 13.67
+    "precio": 18.39
   },
   {
     "id": 121,
@@ -787,12 +787,12 @@
   },
   {
     "id": 123,
-    "titulo": "La leyenda de Spyro",
+    "titulo": "Legend of Spyro: Dawn of the Dragon",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Abandonado",
     "region": "PAL ESP",
-    "portada": "images/ps2/La_leyenda_de Spyro.jpg",
+    "portada": "images/ps2/leyenda_spyro.JPEG",
     "favorito": false,
     "estado": "Buen estado, completo con su manual",
     "descripcion": "La leyenda de Spyro (The Legend of Spyro) es una aclamada trilogía de videojuegos que reinició por completo la historia del famoso dragón morado en PlayStation 2, alejándose del tono infantil y colorido de los juegos originales de PS1 para ofrecer una aventura de acción y fantasía mucho más madura, oscura y épica.",
@@ -801,16 +801,16 @@
       "images/ps2/leyenda_spyro-inside.JPEG",
       "images/ps2/leyenda_spyro-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 28.03
   },
   {
     "id": 124,
-    "titulo": "Lego Indiana",
+    "titulo": "LEGO Indiana Jones: The Original Adventures",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Abandonado",
     "region": "PAL ESP",
-    "portada": "images/ps2/Lego_Indiana.jpg",
+    "portada": "images/ps2/lego-indi.JPEG",
     "favorito": false,
     "estado": "Buen estado, completo con su manual",
     "descripcion": "Lego Indiana Jones: The Original Adventures es un divertido videojuego de acción, aventura y plataformas lanzado en junio de 2008 para la consola PlayStation 2, desarrollado por Traveller's Tales y publicado por LucasArts. Siguiendo el enorme éxito de la saga Lego Star Wars, este título adaptó por primera vez el universo del famoso arqueólogo al formato de bloques de juguete, manteniendo su característico humor mudo y su jugabilidad cooperativa.",
@@ -819,11 +819,11 @@
       "images/ps2/logo-indi-inside.JPEG",
       "images/ps2/lego-indi-back.JPEG"
     ],
-    "precio": 5.89
+    "precio": 5.88
   },
   {
     "id": 125,
-    "titulo": "Lego Star Wars 2",
+    "titulo": "LEGO Star Wars II Original Trilogy",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Abandonado",
@@ -837,16 +837,16 @@
       "images/ps2/lego-starwar2-inside.JPEG",
       "images/ps2/lego-starwar2-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 4.57
   },
   {
     "id": 126,
-    "titulo": "Locos por el Surf",
+    "titulo": "Surf's Up",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Abandonado",
     "region": "PAL ESP",
-    "portada": "images/ps2/Locos_por_surf.jpg",
+    "portada": "images/ps2/locos_surf.JPEG",
     "favorito": false,
     "estado": "Buen estado, completo con su manual",
     "descripcion": "Locos por el Surf (conocido en inglés como Surf's Up) es un videojuego de deportes extremos y acción arcade lanzado en 2007 para PlayStation 2. Desarrollado por Ubisoft, el juego adapta de forma interactiva y muy fiel los acontecimientos de la película animada de Sony Pictures, ofreciendo una jugabilidad que recuerda directamente a clásicos del skate como Tony Hawk pero adaptada por completo a las olas del mar.",
@@ -855,7 +855,7 @@
       "images/ps2/locos_surf-inside.JPEG",
       "images/ps2/locos_surf-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 5.0
   },
   {
     "id": 127,
@@ -864,7 +864,7 @@
     "prestadoA": "",
     "estado_filtro": "Completado",
     "region": "PAL ESP",
-    "portada": "images/ps2/motoGP.jpg",
+    "portada": "images/ps2/motogp.JPEG",
     "favorito": false,
     "estado": "Buen estado, completo con su manual",
     "descripcion": "MotoGP en la consola PlayStation 2 es una aclamada franquicia de simulación y carreras de motociclismo que contó con múltiples entregas icónicas lanzadas a lo largo de la vida de la consola. El desarrollo y legado de la saga en la PS2 se divide principalmente en dos épocas doradas marcadas por los estudios de desarrollo",
@@ -895,7 +895,7 @@
   },
   {
     "id": 129,
-    "titulo": "Disney Monstruos S.A.",
+    "titulo": "Monsters Inc",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Abandonado",
@@ -909,7 +909,7 @@
       "images/ps2/Disney_Monstruos_SA-inside.JPEG",
       "images/ps2/Disney_Monstruos_SA-back.JPEG"
     ],
-    "precio": 13.03
+    "precio": 11.81
   },
   {
     "id": 130,
@@ -927,7 +927,7 @@
       "images/ps2/onimusha-inside.JPEG",
       "images/ps2/onimusha-back.JPEG"
     ],
-    "precio": 11.04
+    "precio": 10.7
   },
   {
     "id": 131,
@@ -972,7 +972,7 @@
     "prestadoA": "",
     "estado_filtro": "Completado",
     "region": "PAL ESP",
-    "portada": "images/ps2/motoGP4.jpg",
+    "portada": "images/ps2/motogp4.JPEG",
     "favorito": false,
     "estado": "Buen estado, completo con su manual",
     "descripcion": "MotoGP 4 es considerado de forma unánime por la crítica y los aficionados como el mejor videojuego de motociclismo de la era de PlayStation 2. Lanzado en septiembre de 2005, fue el último juego de la franquicia desarrollado por la mítica compañía Namco, despidiéndose de la consola con un despliegue masivo de contenido y físicas pulidas al máximo.",
@@ -981,7 +981,7 @@
       "images/ps2/motogp4-inside.JPEG",
       "images/ps2/motogp4-back.JPEG"
     ],
-    "precio": 5.0
+    "precio": 6.35
   },
   {
     "id": 134,
@@ -1021,7 +1021,7 @@
   },
   {
     "id": 137,
-    "titulo": "Ratchet & Clark El Tamaño importa",
+    "titulo": "Ratchet & Clank: Size Matters",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Abandonado",
@@ -1035,7 +1035,7 @@
       "images/ps2/RC_tamaño-inside.JPEG",
       "images/ps2/RC_tamaño-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 30.0
   },
   {
     "id": 138,
@@ -1089,11 +1089,11 @@
       "images/ps2/REveronica-inside.JPEG",
       "images/ps2/REveronica-back.JPEG"
     ],
-    "precio": 18.7
+    "precio": 16.97
   },
   {
     "id": 141,
-    "titulo": "SXR",
+    "titulo": "SXR Snow X Racing",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Abandonado",
@@ -1107,11 +1107,11 @@
       "images/ps2/SXR-inside.JPEG",
       "images/ps2/SXR-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 8.22
   },
   {
     "id": 142,
-    "titulo": "El Señor de los anillos Las dos torres",
+    "titulo": "Lord of the Rings Two Towers",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -1125,7 +1125,7 @@
       "images/ps2/Señor_anillos_dos_torres-inside.JPEG",
       "images/ps2/Señor_anillos_dos_torres-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 8.24
   },
   {
     "id": 143,
@@ -1147,7 +1147,7 @@
   },
   {
     "id": 144,
-    "titulo": "Socom",
+    "titulo": "SOCOM US Navy Seals",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -1165,7 +1165,7 @@
   },
   {
     "id": 145,
-    "titulo": "Socom 2",
+    "titulo": "SOCOM II US Navy Seals",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -1179,11 +1179,11 @@
       "images/ps2/Socom2-inside.JPEG",
       "images/ps2/Socom2-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 4.68
   },
   {
     "id": 146,
-    "titulo": "Socom 3",
+    "titulo": "SOCOM 3 US Navy Seals",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -1197,11 +1197,11 @@
       "images/ps2/Socom_3-inside.JPEG",
       "images/ps2/Socom_3-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 7.97
   },
   {
     "id": 147,
-    "titulo": "Socom Combined Assault",
+    "titulo": "SOCOM US Navy Seals Combined Assault",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -1233,7 +1233,7 @@
       "images/ps2/Sonic_riders-inside.JPEG",
       "images/ps2/Sonic_riders-back.JPEG"
     ],
-    "precio": 7.67
+    "precio": 7.66
   },
   {
     "id": 149,
@@ -1251,7 +1251,7 @@
       "images/ps2/Speed_RAcer-inside.JPEG",
       "images/ps2/Speed_RAcer-back.JPEG"
     ],
-    "precio": 14.21
+    "precio": 14.28
   },
   {
     "id": 150,
@@ -1269,7 +1269,7 @@
       "images/ps2/StarWArs_Battlefront-inside.JPEG",
       "images/ps2/SW_battle-back.JPEG"
     ],
-    "precio": 10.53
+    "precio": 12.02
   },
   {
     "id": 151,
@@ -1287,7 +1287,7 @@
       "images/ps2/StarWArs_Battlefront2-inside.JPEG",
       "images/ps2/StarWArs_Battlefront2-back.JPEG"
     ],
-    "precio": 6.84
+    "precio": 4.22
   },
   {
     "id": 152,
@@ -1305,16 +1305,16 @@
       "images/ps2/StarWArs_e3-inside.JPEG",
       "images/ps2/StarWArs_e3-back.JPEG"
     ],
-    "precio": 8.62
+    "precio": 8.22
   },
   {
     "id": 153,
-    "titulo": "Super Bust a Move",
+    "titulo": "Super Bust-a-Move",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Completado",
     "region": "PAL ESP",
-    "portada": "images/ps2/Super_Bust_a_Move.jpg",
+    "portada": "images/ps2/super_bust.JPEG",
     "favorito": false,
     "estado": "Buen estado, completo con su manual",
     "descripcion": "Super Bust-A-Move (conocido en Japón como Super Puzzle Bobble) es un adictivo videojuego de puzles arcade lanzado para la consola PlayStation 2 en noviembre de 2000 (llegando a Europa en 2001). Desarrollado por Taito y publicado por Acclaim, fue una de las primeras entregas en dar el salto a la sexta generación de consolas, manteniendo la clásica y exitosa fórmula de lanzar burbujas pero renovando por completo el apartado visual y el diseño de los personajes.",
@@ -1323,16 +1323,16 @@
       "images/ps2/super_bust-inside.JPEG",
       "images/ps2/super_bust-back.JPEG"
     ],
-    "precio": 10.47
+    "precio": 5.54
   },
   {
     "id": 154,
-    "titulo": "Disney Tarzan",
+    "titulo": "Tarzan Untamed",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Abandonado",
     "region": "PAL ESP",
-    "portada": "images/ps2/Tarzan.jpg",
+    "portada": "images/ps2/Disney_tarzan.JPEG",
     "favorito": false,
     "estado": "Buen estado, completo con su manual",
     "descripcion": "Disney's Tarzan: Freeride (conocido en Norteamérica como Tarzan: Untamed) es un videojuego de acción y aventura lanzado para PlayStation 2 en noviembre de 2001. Desarrollado por Ubisoft Montreal, este título funciona como una secuela directa de la película animada de 1999, expandiendo la franquicia con una historia completamente nueva que mezcla el plataformeo tradicional con mecánicas inspiradas en los deportes extremos.",
@@ -1341,7 +1341,7 @@
       "images/ps2/Disney_tarzan-inisde.JPEG",
       "images/ps2/Disney_tarzan-back.JPEG"
     ],
-    "precio": 13.17
+    "precio": 12.97
   },
   {
     "id": 155,
@@ -1359,7 +1359,7 @@
       "images/ps2/Tekken4-inside.JPEG",
       "images/ps2/Tekken4-back.JPEG"
     ],
-    "precio": 10.68
+    "precio": 8.0
   },
   {
     "id": 156,
@@ -1377,7 +1377,7 @@
       "images/ps2/Tekken_tag-inside.JPEG",
       "images/ps2/Tekken_tag-back.JPEG"
     ],
-    "precio": 9.7
+    "precio": 13.67
   },
   {
     "id": 157,
@@ -1431,11 +1431,11 @@
       "images/ps2/toca_racer2-inside.JPEG",
       "images/ps2/toca_racer2-back.JPEG"
     ],
-    "precio": 10.42
+    "precio": 5.25
   },
   {
     "id": 160,
-    "titulo": "Lara Croft, Tomb Raider el Angel de la Oscuridad",
+    "titulo": "Tomb Raider Angel of Darkness",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Pendiente",
@@ -1449,7 +1449,7 @@
       "images/ps2/LaraCroft_angel-inside.JPEG",
       "images/ps2/LaraCroft_angel-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 7.65
   },
   {
     "id": 161,
@@ -1485,7 +1485,7 @@
       "images/ps2/juiced2-inside.JPEG",
       "images/ps2/juiced2-back.JPEG"
     ],
-    "precio": 13.79
+    "precio": 6.1
   },
   {
     "id": 163,
@@ -1503,7 +1503,7 @@
       "images/ps2/sims-inside.JPEG",
       "images/ps2/sims-back.JPEG"
     ],
-    "precio": 6.08
+    "precio": 6.56
   },
   {
     "id": 164,
@@ -1561,7 +1561,7 @@
   },
   {
     "id": 167,
-    "titulo": "BUZZ",
+    "titulo": "Buzz Das Mega-Quiz",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -1575,7 +1575,7 @@
       "images/ps2/BUZZ-inside.JPEG",
       "images/ps2/BUZZ-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 7.39
   },
   {
     "id": 168,
@@ -1610,7 +1610,7 @@
       "images/ps2/FIFA13-inside.JPEG",
       "images/ps2/FIFA13-back.JPEG"
     ],
-    "precio": 16.17
+    "precio": 16.19
   },
   {
     "id": 170,
@@ -1628,7 +1628,7 @@
       "images/ps2/GOW2-inside.JPEG",
       "images/ps2/GOW2-back.JPEG"
     ],
-    "precio": 19.39
+    "precio": 23.23
   },
   {
     "id": 171,
@@ -1776,7 +1776,7 @@
   },
   {
     "id": 179,
-    "titulo": "Roland Garros 2005",
+    "titulo": "Roland Garros Paris 2005",
     "plataforma": "PlayStation 2",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -1848,7 +1848,7 @@
   },
   {
     "id": 201,
-    "titulo": "Call of Duty Modern Warface",
+    "titulo": "Call of Duty 4: Modern Warfare",
     "plataforma": "XBOX 360",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -1862,7 +1862,7 @@
       "images/xbox360/call_of_duty_modern-inside.JPEG",
       "images/xbox360/call_of_duty_modern-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 8.48
   },
   {
     "id": 202,
@@ -1884,7 +1884,7 @@
   },
   {
     "id": 203,
-    "titulo": "Kinect Adeventures",
+    "titulo": "Kinect Adventures",
     "plataforma": "XBOX 360",
     "prestadoA": "",
     "estado_filtro": "Abandonado",
@@ -1898,11 +1898,11 @@
       "images/xbox360/Kinect Adeventures-inside.JPEG",
       "images/xbox360/Kinect Adeventures-back.JPEG"
     ],
-    "precio": 2.63
+    "precio": 2.7
   },
   {
     "id": 301,
-    "titulo": "Everybodys Golf World Tour",
+    "titulo": "Everybody's Golf: World Tour",
     "plataforma": "PlayStation 3",
     "prestadoA": "",
     "estado_filtro": "Abandonado",
@@ -1916,7 +1916,7 @@
       "images/ps3/Everybodys_golf_world_tour-inside.JPEG",
       "images/ps3/Everybodys_golf_world_tour-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 10.0
   },
   {
     "id": 302,
@@ -1952,7 +1952,7 @@
       "images/ps3/FFXIII-inside.JPEG",
       "images/ps3/FFXIII-back.JPEG"
     ],
-    "precio": 4.66
+    "precio": 6.83
   },
   {
     "id": 304,
@@ -1974,7 +1974,7 @@
   },
   {
     "id": 305,
-    "titulo": "God of War Triologia",
+    "titulo": "God of War Collection",
     "plataforma": "PlayStation 3",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -1989,11 +1989,11 @@
       "images/ps3/God_off_War_Triologia-inside2.JPEG",
       "images/ps3/God_off_War_Triologia-back.JPEG"
     ],
-    "precio": 88.3
+    "precio": 36.59
   },
   {
     "id": 306,
-    "titulo": "Metal Gear Solid: The Legacy Collection 2013",
+    "titulo": "Metal Gear Solid: The Legacy Collection",
     "plataforma": "PlayStation 3",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -2008,7 +2008,7 @@
       "images/ps3/Metal_colection-inside2.JPEG",
       "images/ps3/Metal_colection-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 54.79
   },
   {
     "id": 307,
@@ -2026,7 +2026,7 @@
       "images/ps3/NBA2k8-inside.JPEG",
       "images/ps3/NBA2k8-back.JPEG"
     ],
-    "precio": 4.73
+    "precio": 4.74
   },
   {
     "id": 308,
@@ -2044,7 +2044,7 @@
       "images/ps3/Resistance-inside.JPEG",
       "images/ps3/Resistance-back.JPEG"
     ],
-    "precio": 6.63
+    "precio": 7.02
   },
   {
     "id": 309,
@@ -2062,7 +2062,7 @@
       "images/ps3/Socom_confrontation-inside.JPEG",
       "images/ps3/Socom_confrontation-back.JPEG"
     ],
-    "precio": 4.76
+    "precio": 4.68
   },
   {
     "id": 310,
@@ -2084,7 +2084,7 @@
   },
   {
     "id": 311,
-    "titulo": "Blazing Angels",
+    "titulo": "Blazing Angels Squadrons of WWII",
     "plataforma": "PlayStation 3",
     "prestadoA": "",
     "estado_filtro": "Abandonado",
@@ -2098,7 +2098,7 @@
       "images/ps3/blazing_angels-inside.JPEG",
       "images/ps3/blazing_angels-back.JPEG"
     ],
-    "precio": 8.27
+    "precio": 5.09
   },
   {
     "id": 312,
@@ -2116,7 +2116,7 @@
       "images/ps3/f1champ-inside.JPEG",
       "images/ps3/f1champ-back.JPEG"
     ],
-    "precio": 6.0
+    "precio": 6.84
   },
   {
     "id": 313,
@@ -2170,7 +2170,7 @@
       "images/ps3/heavenly_sword-inside.JPEG",
       "images/ps3/heavenly_sword-back.JPEG"
     ],
-    "precio": 11.44
+    "precio": 10.53
   },
   {
     "id": 316,
@@ -2192,7 +2192,7 @@
   },
   {
     "id": 317,
-    "titulo": "House of The Dead Overkill",
+    "titulo": "The House Of The Dead Overkill Extended Cut",
     "plataforma": "PlayStation 3",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -2206,7 +2206,7 @@
       "images/ps3/house_of_dead_overkill-inside.JPEG",
       "images/ps3/house_of_dead_overkill-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 13.33
   },
   {
     "id": 318,
@@ -2242,7 +2242,7 @@
       "images/ps3/killzone3-inside.JPEG",
       "images/ps3/killzone3-back.JPEG"
     ],
-    "precio": 5.53
+    "precio": 5.72
   },
   {
     "id": 320,
@@ -2264,7 +2264,7 @@
   },
   {
     "id": 321,
-    "titulo": "Metal Gear 4",
+    "titulo": "Metal Gear Solid 4 Guns of the Patriots",
     "plataforma": "PlayStation 3",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -2278,7 +2278,7 @@
       "images/ps3/metal_gear4-inside.JPEG",
       "images/ps3/metal_gear4-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 8.82
   },
   {
     "id": 322,
@@ -2318,7 +2318,7 @@
   },
   {
     "id": 324,
-    "titulo": "Stunman Ignition",
+    "titulo": "Stuntman Ignition",
     "plataforma": "PlayStation 3",
     "prestadoA": "",
     "estado_filtro": "Pendiente",
@@ -2332,11 +2332,11 @@
       "images/ps3/stunman_ignition-inside.JPEG",
       "images/ps3/stunman_ignition-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 5.56
   },
   {
     "id": 325,
-    "titulo": "Uncharted El tesoro de Drake",
+    "titulo": "Uncharted Drake's Fortune",
     "plataforma": "PlayStation 3",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -2350,16 +2350,16 @@
       "images/ps3/uncharted-inside.JPEG",
       "images/ps3/uncharted-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 6.0
   },
   {
     "id": 326,
-    "titulo": "Uncharted 2 El reino de los ladores",
+    "titulo": "Uncharted 2: Among Thieves",
     "plataforma": "PlayStation 3",
     "prestadoA": "",
     "estado_filtro": "Completado",
     "region": "PAL ESP",
-    "portada": "images/ps3/uncharted2.jpg",
+    "portada": "images/ps3/uncharted2.JPEG",
     "favorito": false,
     "estado": "Buen estado general, con si manual y disco correcto",
     "descripcion": "Uncharted 2: El reino de los ladores para PlayStation 3 (conocido en inglés como Among Thieves) es un videojuego de acción y aventura en tercera persona desarrollado por Naughty Dog y publicado por Sony Computer Entertainment. Lanzado en octubre de 2009, es considerado de forma unánime como uno de los mejores videojuegos de la historia y el techo técnico indiscutible de su generación, ganando más de 200 premios al Juego del Año (GOTY).",
@@ -2368,16 +2368,16 @@
       "images/ps3/uncharted2-inside.JPEG",
       "images/ps3/uncharted2-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 4.24
   },
   {
     "id": 327,
-    "titulo": "Uncharted 3 La traición de Drake ",
+    "titulo": "Uncharted 3: Drake's Deception",
     "plataforma": "PlayStation 3",
     "prestadoA": "",
     "estado_filtro": "Completado",
     "region": "PAL ESP",
-    "portada": "images/ps3/uncharted3.jpg",
+    "portada": "images/ps3/uncharted3.JPEG",
     "favorito": false,
     "estado": "Buen estado general, con si manual y disco correcto",
     "descripcion": "Uncharted 3: La traición de Drake para PlayStation 3 (conocido en inglés como Drake's Deception) es un videojuego de acción y aventura en tercera persona desarrollado por Naughty Dog y publicado por Sony Computer Entertainment. Lanzado en noviembre de 2011, supuso el espectacular cierre de la trilogía original en la consola, enfocándose en un despliegue visual cinematográfico sin precedentes y en profundizar en los lazos afectivos de sus protagonistas.",
@@ -2386,7 +2386,7 @@
       "images/ps3/uncharted3-inside.JPEG",
       "images/ps3/uncharted3-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 6.0
   },
   {
     "id": 328,
@@ -2402,7 +2402,7 @@
     "imagenes": [
       "images/ps3/Play_station_move.jpg"
     ],
-    "precio": 0.0
+    "precio": 10.0
   },
   {
     "id": 329,
@@ -2420,7 +2420,7 @@
       "images/ps3/Resistance3-inside.JPEG",
       "images/ps3/Resistance3-back.JPEG"
     ],
-    "precio": 12.72
+    "precio": 11.62
   },
   {
     "id": 330,
@@ -2439,7 +2439,7 @@
   },
   {
     "id": 331,
-    "titulo": "SingStar POP 2009",
+    "titulo": "SingStar Pop Edition",
     "plataforma": "PlayStation 3",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -2453,11 +2453,11 @@
       "images/ps3/SingStarPOP2009-inside.JPEG",
       "images/ps3/SingStarPOP2009-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 6.75
   },
   {
     "id": 332,
-    "titulo": "Red Dead Rendemtion",
+    "titulo": "Red Dead Redemption",
     "plataforma": "PlayStation 3",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -2471,7 +2471,7 @@
       "images/ps3/RedDeadRendemtion-inside.JPEG",
       "images/ps3/RedDeadRendemtion-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 4.63
   },
   {
     "id": 333,
@@ -2489,7 +2489,7 @@
       "images/ps3/LANoire-inside.JPEG",
       "images/ps3/LANoire-back.JPEG"
     ],
-    "precio": 3.28
+    "precio": 3.27
   },
   {
     "id": 334,
@@ -2507,7 +2507,7 @@
       "images/ps3/sleepingdogs-inside.JPEG",
       "images/ps3/sleepingdogs-back.JPEG"
     ],
-    "precio": 4.44
+    "precio": 4.43
   },
   {
     "id": 335,
@@ -2525,7 +2525,7 @@
       "images/ps3/Singularity-inside.JPEG",
       "images/ps3/Singularity-back.JPEG"
     ],
-    "precio": 13.05
+    "precio": 11.18
   },
   {
     "id": 336,
@@ -2543,7 +2543,7 @@
       "images/ps3/Syndicate-inside.JPEG",
       "images/ps3/Syndicate-back.JPEG"
     ],
-    "precio": 7.4
+    "precio": 6.49
   },
   {
     "id": 337,
@@ -2561,7 +2561,7 @@
       "images/ps3/MirrorsEdge-inside.JPEG",
       "images/ps3/MirrorsEdge-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 5.0
   },
   {
     "id": 337,
@@ -2579,7 +2579,7 @@
       "images/ps3/MassEffect2-inside.JPEG",
       "images/ps3/MassEffect2-back.JPEG"
     ],
-    "precio": 4.92
+    "precio": 4.9
   },
   {
     "id": 338,
@@ -2597,7 +2597,7 @@
       "images/ps3/CallDutyBlackOps-inside.JPEG",
       "images/ps3/CallDutyBlackOps-back.JPEG"
     ],
-    "precio": 5.3
+    "precio": 4.75
   },
   {
     "id": 339,
@@ -2615,11 +2615,11 @@
       "images/ps3/EnemyFront-inside.JPEG",
       "images/ps3/EnemyFront-back.JPEG"
     ],
-    "precio": 10.77
+    "precio": 10.76
   },
   {
     "id": 340,
-    "titulo": "La Tierra Media: Sombras de Mordor",
+    "titulo": "Middle Earth: Shadow of Mordor",
     "plataforma": "PlayStation 3",
     "prestadoA": "",
     "estado_filtro": "Pendiente",
@@ -2633,7 +2633,7 @@
       "images/ps3/SombrasMordOr-inside.JPEG",
       "images/ps3/SombrasMordOr-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 7.97
   },
   {
     "id": 341,
@@ -2651,7 +2651,7 @@
       "images/ps3/DeadSpace-inside.JPEG",
       "images/ps3/DeadSpace-back.JPEG"
     ],
-    "precio": 9.05
+    "precio": 8.92
   },
   {
     "id": 342,
@@ -2669,11 +2669,65 @@
       "images/ps3/hunted-inside.JPEG",
       "images/ps3/hunted-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 10.0
+  },
+  {
+    "id": 343,
+    "titulo": "Grand Theft Auto V",
+    "plataforma": "PlayStation 3",
+    "prestadoA": "",
+    "estado_filtro": "Pendiente",
+    "region": "PAL ESP",
+    "portada": "images/ps3/gta5.JPEG",
+    "favorito": false,
+    "estado": "Buen estado general, con su manual y disco correcto",
+    "descripcion": "Grand Theft Auto V (GTA V) es un videojuego de acción y aventura en mundo abierto desarrollado por Rockstar North y lanzado originalmente para PS3 en septiembre de 2013. Historia y ambientación: La acción transcurre en la ficticia ciudad de Los Santos y sus alrededores en el condado de Blaine (inspirados en Los Ángeles y el sur de California). Por primera vez en la saga, la trama gira en torno a tres protagonistas jugables cuyas vidas se entrelazan mientras planean y ejecutan una serie de arriesgados atracos",
+    "imagenes": [
+      "images/ps3/gta5.JPEG",
+      "images/ps3/gta5-inside.JPEG",
+      "images/ps3/gta5-back.JPEG"
+    ],
+    "precio": 6.66
+  },
+  {
+    "id": 344,
+    "titulo": "Spec Ops The Line",
+    "plataforma": "PlayStation 3",
+    "prestadoA": "",
+    "estado_filtro": "Pendiente",
+    "region": "PAL ESP",
+    "portada": "images/ps3/specops.JPEG",
+    "favorito": false,
+    "estado": "Buen estado general, con su manual y disco correcto",
+    "descripcion": "Spec Ops: The Line es un videojuego de disparos y acción táctica en tercera persona desarrollado por Yager Development y publicado por 2K Games para PlayStation 3 en junio de 2012. A diferencia de los títulos bélicos convencionales, destaca por ofrecer una profunda narrativa psicológica y antibélica inspirada en la novela El corazón de las tinieblas.",
+    "imagenes": [
+      "images/ps3/specops.JPEG",
+      "images/ps3/specops-inside.JPEG",
+      "images/ps3/specops-back.JPEG"
+    ],
+    "precio": 23.81
+  },
+  {
+    "id": 345,
+    "titulo": "Jericho",
+    "plataforma": "PlayStation 3",
+    "prestadoA": "",
+    "estado_filtro": "Pendiente",
+    "region": "PAL ESP",
+    "portada": "images/ps3/Jericho.JPEG",
+    "favorito": false,
+    "estado": "Buen estado general, con su manual y disco correcto",
+    "descripcion": "Clive Barker's Jericho en PS3 es un shooter de terror táctico de culto desarrollado por el estudio español MercurySteam y lanzado en 2007. Aunque recibió críticas mixtas en su estreno, hoy se valora por su atmósfera opresiva y diseño artístico único.",
+    "imagenes": [
+      "images/ps3/Jericho.JPEG",
+      "images/ps3/Jericho-inside.JPEG",
+      "images/ps3/Jericho-back.JPEG"
+    ],
+    "precio": 9.88
   },
   {
     "id": 401,
-    "titulo": "BloodStained",
+    "titulo": "Bloodstained: Ritual of the Night",
     "plataforma": "PlayStation 4",
     "prestadoA": "",
     "estado_filtro": "Pendiente",
@@ -2687,7 +2741,7 @@
       "images/ps4/BloodStained-inside.JPEG",
       "images/ps4/BloodStained-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 15.12
   },
   {
     "id": 402,
@@ -2758,11 +2812,11 @@
       "images/ps4/SW_battle-inside.JPEG",
       "images/ps4/SW_battle-back.JPEG"
     ],
-    "precio": 4.1
+    "precio": 6.58
   },
   {
     "id": 406,
-    "titulo": "Starklink",
+    "titulo": "Starlink: Battle for Atlas [Starter Pack]",
     "plataforma": "PlayStation 4",
     "prestadoA": "",
     "estado_filtro": "Pendiente",
@@ -2774,7 +2828,7 @@
     "imagenes": [
       "images/ps4/Starklink.jpg"
     ],
-    "precio": 0.0
+    "precio": 7.48
   },
   {
     "id": 407,
@@ -2791,11 +2845,11 @@
       "images/ps4/Cyberounk2077.JPEG",
       "images/ps4/Cyberounk2077-back.JPEG"
     ],
-    "precio": 15.53
+    "precio": 15.52
   },
   {
     "id": 408,
-    "titulo": "Dredge",
+    "titulo": "Dredge: Deluxe Edition",
     "plataforma": "PlayStation 4",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -2808,7 +2862,7 @@
       "images/ps4/dredge.JPEG",
       "images/ps4/Dredge-BACK.JPEG"
     ],
-    "precio": 0.0
+    "precio": 17.22
   },
   {
     "id": 409,
@@ -2878,11 +2932,11 @@
       "images/ps4/GTsport-inside.JPEG",
       "images/ps4/GTsport-back.JPEG"
     ],
-    "precio": 10.6
+    "precio": 6.27
   },
   {
     "id": 413,
-    "titulo": "Guardianes de la galaxia",
+    "titulo": "Marvel's Guardians of the Galaxy",
     "plataforma": "PlayStation 4",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -2895,7 +2949,7 @@
       "images/ps4/Guardianes.JPEG",
       "images/ps4/Guardianes-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 15.0
   },
   {
     "id": 414,
@@ -2912,7 +2966,7 @@
       "images/ps4/hollow_knight.JPEG",
       "images/ps4/Hollow_knight-back.JPEG"
     ],
-    "precio": 20.96
+    "precio": 20.99
   },
   {
     "id": 415,
@@ -2930,7 +2984,7 @@
       "images/ps4/SW_Jedi_fallen-inside.JPEG",
       "images/ps4/SW_Jedi_fallen-back.JPEG"
     ],
-    "precio": 4.3
+    "precio": 4.51
   },
   {
     "id": 417,
@@ -2970,7 +3024,7 @@
   },
   {
     "id": 419,
-    "titulo": "The Last of Us",
+    "titulo": "The Last of Us Remastered",
     "plataforma": "PlayStation 4",
     "prestadoA": "Jose H Vane",
     "region": "PAL ESP",
@@ -2981,11 +3035,11 @@
     "imagenes": [
       "images/ps4/the_last_us.JPG"
     ],
-    "precio": 0.0
+    "precio": 6.41
   },
   {
     "id": 420,
-    "titulo": "The Last of Us 2",
+    "titulo": "The Last of Us Part II",
     "plataforma": "PlayStation 4",
     "prestadoA": "Jose H Vane",
     "region": "PAL ESP",
@@ -2996,11 +3050,11 @@
     "imagenes": [
       "images/ps4/the_last_us2.JPG"
     ],
-    "precio": 0.0
+    "precio": 8.99
   },
   {
     "id": 421,
-    "titulo": "Lego Marvel",
+    "titulo": "LEGO Marvel Super Heroes",
     "plataforma": "PlayStation 4",
     "prestadoA": "",
     "estado_filtro": "Abandonado",
@@ -3014,11 +3068,11 @@
       "images/ps4/Lego_Marvel-inside.JPEG",
       "images/ps4/Lego_Marvel-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 6.72
   },
   {
     "id": 422,
-    "titulo": "Uncharted 4",
+    "titulo": "Uncharted 4 A Thief's End",
     "plataforma": "PlayStation 4",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -3032,11 +3086,11 @@
       "images/ps4/Uncharted4-inside.JPEG",
       "images/ps4/Uncharted4-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 9.0
   },
   {
     "id": 423,
-    "titulo": "Red Dead Rendemtion 2",
+    "titulo": "Red Dead Redemption 2",
     "plataforma": "PlayStation 4",
     "prestadoA": "Jose H Vane",
     "region": "PAL ESP",
@@ -3047,11 +3101,11 @@
     "imagenes": [
       "images/ps4/red_dead_revolver2.JPG"
     ],
-    "precio": 0.0
+    "precio": 12.05
   },
   {
     "id": 424,
-    "titulo": "God of War 2018",
+    "titulo": "God of War",
     "plataforma": "PlayStation 4",
     "prestadoA": "Jose H Vane",
     "region": "PAL ESP",
@@ -3062,7 +3116,7 @@
     "imagenes": [
       "images/ps4/god_of_war2018.JPG"
     ],
-    "precio": 0.0
+    "precio": 9.42
   },
   {
     "id": 425,
@@ -3077,11 +3131,11 @@
     "imagenes": [
       "images/ps4/god_of_war_ragna.JPG"
     ],
-    "precio": 20.15
+    "precio": 19.93
   },
   {
     "id": 426,
-    "titulo": "Titan Fall 2",
+    "titulo": "Titanfall 2",
     "plataforma": "PlayStation 4",
     "prestadoA": "Jose H Vane",
     "region": "PAL ESP",
@@ -3092,7 +3146,7 @@
     "imagenes": [
       "images/ps4/titanfall2.JPG"
     ],
-    "precio": 0.0
+    "precio": 4.93
   },
   {
     "id": 427,
@@ -3107,7 +3161,7 @@
     "imagenes": [
       "images/ps4/FFXV.JPG"
     ],
-    "precio": 6.35
+    "precio": 5.76
   },
   {
     "id": 428,
@@ -3122,7 +3176,7 @@
     "imagenes": [
       "images/ps4/NBA2k15.JPG"
     ],
-    "precio": 4.8
+    "precio": 5.04
   },
   {
     "id": 429,
@@ -3137,7 +3191,7 @@
     "imagenes": [
       "images/ps4/singstar_megahits.JPG"
     ],
-    "precio": 0.0
+    "precio": 5.0
   },
   {
     "id": 430,
@@ -3152,7 +3206,7 @@
     "imagenes": [
       "images/ps4/spyro.JPG"
     ],
-    "precio": 13.92
+    "precio": 16.2
   },
   {
     "id": 431,
@@ -3184,11 +3238,11 @@
       "images/ps4/Metal_surv.JPEG",
       "images/ps4/Metal_surv-back.JPEG"
     ],
-    "precio": 7.86
+    "precio": 7.31
   },
   {
     "id": 433,
-    "titulo": "MotoGp17",
+    "titulo": "MotoGP 17",
     "plataforma": "PlayStation 4",
     "prestadoA": "",
     "estado_filtro": "Abandonado",
@@ -3202,7 +3256,7 @@
       "images/ps4/motoGp17-inside.JPEG",
       "images/ps4/motoGp17-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 5.54
   },
   {
     "id": 434,
@@ -3220,11 +3274,11 @@
       "images/ps4/Nier_automata-inside.JPEG",
       "images/ps4/Nier_automata-back.JPEG"
     ],
-    "precio": 10.97
+    "precio": 10.96
   },
   {
     "id": 435,
-    "titulo": "Nier Replicant",
+    "titulo": "NieR Replicant Ver.1.22474487139",
     "plataforma": "PlayStation 4",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -3237,11 +3291,11 @@
       "images/ps4/Nier-REp.JPEG",
       "images/ps4/Nier-REp-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 20.0
   },
   {
     "id": 436,
-    "titulo": "No Mans Sky",
+    "titulo": "No Man's Sky",
     "plataforma": "PlayStation 4",
     "prestadoA": "",
     "estado_filtro": "Abandonado",
@@ -3254,7 +3308,7 @@
       "images/ps4/No_man_sky.JPEG",
       "images/ps4/No_man_sky-inside.JPEG"
     ],
-    "precio": 0.0
+    "precio": 10.0
   },
   {
     "id": 437,
@@ -3276,7 +3330,7 @@
   },
   {
     "id": 438,
-    "titulo": "Resident Evil 2 Remake",
+    "titulo": "Resident Evil 2",
     "plataforma": "PlayStation 4",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -3289,11 +3343,11 @@
       "images/ps4/RE2_remake.JPEG",
       "images/ps4/RE2_remake-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 10.92
   },
   {
     "id": 439,
-    "titulo": "Resident Evil 3 remake",
+    "titulo": "Resident Evil 3",
     "plataforma": "PlayStation 4",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -3306,7 +3360,7 @@
       "images/ps4/RE_remake.JPEG",
       "images/ps4/RE_remake-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 19.67
   },
   {
     "id": 440,
@@ -3344,7 +3398,7 @@
   },
   {
     "id": 442,
-    "titulo": "Resident Evil VII",
+    "titulo": "Resident Evil 7 Biohazard",
     "plataforma": "PlayStation 4",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -3357,7 +3411,7 @@
       "images/ps4/RE7.JPEG",
       "images/ps4/RE7-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 8.55
   },
   {
     "id": 443,
@@ -3412,7 +3466,7 @@
   },
   {
     "id": 446,
-    "titulo": "Uncharted El legado perdido",
+    "titulo": "Uncharted: The Lost Legacy",
     "plataforma": "PlayStation 4",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -3426,7 +3480,7 @@
       "images/ps4/Uncharted_legacy-inside.JPEG",
       "images/ps4/Uncharted_legacy-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 6.65
   },
   {
     "id": 447,
@@ -3447,7 +3501,7 @@
   },
   {
     "id": 448,
-    "titulo": "The Witcher 3",
+    "titulo": "Witcher 3: Wild Hunt",
     "plataforma": "PlayStation 4",
     "prestadoA": "",
     "estado_filtro": "Pendiente",
@@ -3461,7 +3515,7 @@
       "images/ps4/The_witcher3-inside.JPEG",
       "images/ps4/The_witcher3-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 13.45
   },
   {
     "id": 449,
@@ -3511,7 +3565,7 @@
     "imagenes": [
       "images/ps4/horizon_zero.JPG"
     ],
-    "precio": 10.05
+    "precio": 5.7
   },
   {
     "id": 452,
@@ -3528,7 +3582,7 @@
       "images/ps4/RE_Revelations.JPEG",
       "images/ps4/RE_Revelations-back.JPEG"
     ],
-    "precio": 19.85
+    "precio": 19.76
   },
   {
     "id": 453,
@@ -3545,11 +3599,11 @@
       "images/ps4/RE_Revelations2.JPEG",
       "images/ps4/RE_Revelations2-back.JPEG"
     ],
-    "precio": 14.95
+    "precio": 13.1
   },
   {
     "id": 454,
-    "titulo": "La Tierra Media: Sombras de Guerra",
+    "titulo": "Middle Earth: Shadow of War",
     "plataforma": "PlayStation 4",
     "prestadoA": "",
     "estado_filtro": "Pendiente",
@@ -3563,7 +3617,7 @@
       "images/ps4/SombrasGuerra-inside.JPEG",
       "images/ps4/SombrasGuerra-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 6.52
   },
   {
     "id": 501,
@@ -3598,7 +3652,7 @@
       "images/ps5/Residen_Evil_Requiem.JPEG",
       "images/ps5/Residen_Evil_Requiem-back.JPEG"
     ],
-    "precio": 48.97
+    "precio": 48.86
   },
   {
     "id": 503,
@@ -3620,7 +3674,7 @@
   },
   {
     "id": 504,
-    "titulo": "Tormented Soul 2",
+    "titulo": "Tormented Souls II",
     "plataforma": "PlayStation 5",
     "prestadoA": "",
     "estado_filtro": "Pendiente",
@@ -3634,7 +3688,7 @@
       "images/ps5/Tormented_soul2-inside.JPEG",
       "images/ps5/Tormented_soul2-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 22.43
   },
   {
     "id": 505,
@@ -3674,7 +3728,7 @@
   },
   {
     "id": 507,
-    "titulo": "YAkuza Like a Dragon Infinite Wealth",
+    "titulo": "Like A Dragon: Infinite Wealth",
     "plataforma": "PlayStation 5",
     "prestadoA": "",
     "estado_filtro": "Jugando",
@@ -3688,7 +3742,7 @@
       "images/ps5/YAkuza_Like_a_Dragon_Infinite_Wealth-inside.JPEG",
       "images/ps5/YAkuza_Like_a_Dragon_Infinite_Wealthback.JPEG"
     ],
-    "precio": 0.0
+    "precio": 23.59
   },
   {
     "id": 508,
@@ -3706,11 +3760,11 @@
       "images/ps5/FFXVI-inside.JPEG",
       "images/ps5/FFXVI-back.JPEG"
     ],
-    "precio": 14.73
+    "precio": 14.75
   },
   {
     "id": 509,
-    "titulo": "Final Fantasy VII Remake",
+    "titulo": "Final Fantasy VII Remake Intergrade",
     "plataforma": "PlayStation 5",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -3723,7 +3777,7 @@
       "images/ps5/FFVII_Remake.JPEG",
       "images/ps5/FFVII_Remake-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 26.28
   },
   {
     "id": 510,
@@ -3745,7 +3799,7 @@
   },
   {
     "id": 511,
-    "titulo": "The Stanley Parable",
+    "titulo": "The Stanley Parable Ultra Deluxe",
     "plataforma": "PlayStation 5",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -3758,11 +3812,11 @@
       "images/ps5/The_Stanley_parable.JPEG",
       "images/ps5/The_Stanley_parable-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 47.06
   },
   {
     "id": 512,
-    "titulo": "Prince Persia Lost Crown",
+    "titulo": "Prince Of Persia: The Lost Crown",
     "plataforma": "PlayStation 5",
     "prestadoA": "",
     "estado_filtro": "Pendiente",
@@ -3775,7 +3829,7 @@
       "images/ps5/Prince_persia_lost_crown.JPEG",
       "images/ps5/Prince_persia_lost_crown-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 9.56
   },
   {
     "id": 513,
@@ -3830,7 +3884,7 @@
   },
   {
     "id": 516,
-    "titulo": "Tomb Raider Remastered",
+    "titulo": "Tomb Raider I-III Remastered [Deluxe Edition]",
     "plataforma": "PlayStation 5",
     "prestadoA": "",
     "estado_filtro": "Jugando",
@@ -3844,11 +3898,11 @@
       "images/ps5/Tomb_Raider_Remastered-side.JPEG",
       "images/ps5/Tomb_Raider_Remastered-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 32.91
   },
   {
     "id": 517,
-    "titulo": "Alan Wake 2",
+    "titulo": "Alan Wake II: Deluxe Edition",
     "plataforma": "PlayStation 5",
     "prestadoA": "",
     "estado_filtro": "Jugando",
@@ -3862,11 +3916,11 @@
       "images/ps5/Alan_Wake2-inside.JPEG",
       "images/ps5/Alan_Wake2-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 24.84
   },
   {
     "id": 518,
-    "titulo": "Jedi Suvirvor",
+    "titulo": "Star Wars Jedi: Survivor",
     "plataforma": "PlayStation 5",
     "prestadoA": "",
     "estado_filtro": "Jugando",
@@ -3880,11 +3934,11 @@
       "images/ps5/Jedi_suvirvor-insie.JPEG",
       "images/ps5/Jedi_suvirvor-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 10.18
   },
   {
     "id": 519,
-    "titulo": "Expedition 33",
+    "titulo": "Clair Obscur: Expedition 33",
     "plataforma": "PlayStation 5",
     "prestadoA": "",
     "estado_filtro": "Completado",
@@ -3898,11 +3952,11 @@
       "images/ps5/Expedition33-inside.JPEG",
       "images/ps5/Expedition33-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 28.28
   },
   {
     "id": 520,
-    "titulo": "Suicide Squad",
+    "titulo": "Suicide Squad: Kill The Justice League",
     "plataforma": "PlayStation 5",
     "prestadoA": "",
     "estado_filtro": "Abandonado",
@@ -3916,7 +3970,7 @@
       "images/ps5/Suicide_Squad-insie.JPEG",
       "images/ps5/Suicide_Squad-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 11.56
   },
   {
     "id": 521,
@@ -3934,7 +3988,7 @@
       "images/ps5/Robocop_Rogue_city-inside.JPEG",
       "images/ps5/Robocop_Rogue_city-back.JPEG"
     ],
-    "precio": 13.53
+    "precio": 20.23
   },
   {
     "id": 522,
@@ -3951,7 +4005,7 @@
       "images/ps5/Kingdom_come_deliverance2.JPEG",
       "images/ps5/Kingdom_come_deliverance2-back.JPEG"
     ],
-    "precio": 25.06
+    "precio": 22.7
   },
   {
     "id": 523,
@@ -3989,7 +4043,7 @@
   },
   {
     "id": 526,
-    "titulo": "Indiana Jones y el Gran Círculo",
+    "titulo": "Indiana Jones And The Great Circle",
     "plataforma": "PlayStation 5",
     "prestadoA": "",
     "estado_filtro": "Pendiente",
@@ -4003,7 +4057,7 @@
       "images/ps5/Indiana_Jones_Gran_CIrculo-inside.JPEG",
       "images/ps5/Indiana_Jones_Gran_Circulo-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 71.46
   },
   {
     "id": 527,
@@ -4041,7 +4095,7 @@
   },
   {
     "id": 529,
-    "titulo": "The Lord Of The Rings Gollum",
+    "titulo": "Lord of the Rings: Gollum",
     "plataforma": "PlayStation 5",
     "prestadoA": "",
     "estado_filtro": "Pendiente",
@@ -4054,7 +4108,7 @@
       "images/ps5/The_Lord_Of_The_Rings_Gollum.jpg",
       "images/ps5/The_Lord_Of_The_Rings_Gollum-back.jpg"
     ],
-    "precio": 0.0
+    "precio": 11.3
   },
   {
     "id": 530,
@@ -4071,7 +4125,7 @@
       "images/ps5/PRAGMATA.JPEG",
       "images/ps5/PRAGMATA-back.JPEG"
     ],
-    "precio": 42.99
+    "precio": 39.13
   },
   {
     "id": 531,
@@ -4088,7 +4142,7 @@
       "images/ps5/TAPE.JPEG",
       "images/ps5/TAPE-back.JPEG"
     ],
-    "precio": 21.87
+    "precio": 21.86
   },
   {
     "id": 532,
@@ -4105,11 +4159,45 @@
       "images/ps5/Stellar_Blade.JPEG",
       "images/ps5/Stellar_Blade-back.JPEG"
     ],
-    "precio": 38.06
+    "precio": 29.75
+  },
+  {
+    "id": 533,
+    "titulo": "Castlevania: Belmont's Curse: Midnight Edition [Night One]",
+    "plataforma": "PlayStation 5",
+    "prestadoA": "",
+    "estado_filtro": "Pendiente",
+    "region": "PAL ESP",
+    "portada": "images/ps5/castlevania.JPEG",
+    "favorito": false,
+    "estado": "JUEGO PRECINTADO",
+    "descripcion": "videojuego de acción y exploración en 2D (Metroidvania) desarrollado por Evil Empire y Motion Twin, y publicado por KONAMI para PS5 el 15 de octubre de 2026. Historia y ambientación: La trama transcurre en París en el año 1499, exactamente 23 años después de los eventos de Castlevania III: Dracula Curse. Cuando la ciudad es atacada por criaturas infernales, Trevor Belmont y su hija Rose Belmont acuden a combatirlas. Tras separarse de su padre, Rose toma el protagonismo armada con el legendario látigo sagrado Vampire Killer mientras intenta controlar una maldición de Drácula en su brazo y desentraña una oscura conspiración.",
+    "imagenes": [
+      "images/ps5/castlevania.JPEG",
+      "images/ps5/castlevania-back.JPEG"
+    ],
+    "precio": 25.0
+  },
+  {
+    "id": 534,
+    "titulo": "Final Fantasy Resonance",
+    "plataforma": "PlayStation 5",
+    "prestadoA": "",
+    "estado_filtro": "Pendiente",
+    "region": "PAL ESP",
+    "portada": "images/ps5/ff_resonance.jpg",
+    "favorito": false,
+    "estado": "JUEGO PRECINTADO",
+    "descripcion": "Final Fantasy Resonance es un RPG por turnos en estilo HD-2D de Square Enix (con Lancarse Ltd. y Team Asano / Creative Studio V) que reconstruye desde cero el primer arco narrativo de Final Fantasy Brave Exvius eliminando el sistema gacha. Salió el 22 de octubre de 2026 para PC (Steam/Xbox), PS5, Xbox Series X|S, Nintendo Switch y Nintendo Switch 2, con textos en español y voces en inglés o japonés.",
+    "imagenes": [
+      "images/ps5/ff_resonance.jpg",
+      "images/ps5/ff_resonance-back.jpg"
+    ],
+    "precio": 39.33
   },
   {
     "id": 524,
-    "titulo": "Soul Reaver Remastered",
+    "titulo": "Legacy Of Kain Soul Reaver 1 & 2 Remastered [Deluxe Edition]",
     "plataforma": "PlayStation 5",
     "prestadoA": "",
     "estado_filtro": "Pendiente",
@@ -4122,6 +4210,6 @@
       "images/ps5/Soul_Reaver_Remastered.JPEG",
       "images/ps5/Soul_Reaver_Remastered-back.JPEG"
     ],
-    "precio": 0.0
+    "precio": 35.0
   }
 ]
