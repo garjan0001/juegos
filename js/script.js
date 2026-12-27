@@ -283,13 +283,13 @@ function renderizarJuegos() {
                 <div class="game-region">🌍 ${escapeHtml(juego.region || 'Sin región')}</div>
                 ${estadoMostrar ? `<div class="game-estado">${estadoMostrar}</div>` : ''}
                 
-                <!-- Botón para ver precio en Retro Index -->
-                <a href="${urlRetroIndex(juego)}"
-                   target="_blank"
-                   rel="noopener noreferrer"
+                <!-- Botón para ver precio en eBay -->
+                <a href="https://www.ebay.es/sch/i.html?_nkw=${encodeURIComponent(juego.titulo + ' ' + (juego.plataforma || ''))}&LH_Sold=1&LH_Complete=1" 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
                    class="btn-precio"
                    onclick="event.stopPropagation();">
-                   🏷️ Ver en Retro Index
+                   🏷️ Ver en eBay (Vendidos)
                 </a>
 
                 <!-- NUEVO: Botón para buscar en Wallapop -->
@@ -653,22 +653,6 @@ function escapeHtml(text) {
     return div.innerHTML;
 }
 
-function urlRetroIndex(juego) {
-    if (juego.retroindex_url) return juego.retroindex_url;
-    const consolas = {
-        'playstation': 'ps1', 'playstation 1': 'ps1', 'ps1': 'ps1',
-        'playstation 2': 'ps2', 'ps2': 'ps2',
-        'playstation 3': 'ps3', 'ps3': 'ps3',
-        'playstation 4': 'ps4', 'ps4': 'ps4',
-        'playstation 5': 'ps5', 'ps5': 'ps5'
-    };
-    const consola = consolas[String(juego.plataforma || '').toLowerCase().trim()];
-    let url = 'https://retroindex.es/?q=' + encodeURIComponent(juego.titulo || '');
-    if (consola) url += '&consola=' + consola;
-    return url;
-}
-
-
 // ============================================
 // ATEJO DE TECLADO (Ctrl+K)
 // ============================================
@@ -680,3 +664,14 @@ document.addEventListener('keydown', function(e) {
 });
 
 // ============================================
+// EVENTOS DE FILTROS
+// ============================================
+filterPlataforma.addEventListener('change', aplicarFiltrosYOrden);
+filterEstado.addEventListener('change', aplicarFiltrosYOrden);
+filterOrden.addEventListener('change', aplicarFiltrosYOrden);
+filterBusqueda.addEventListener('input', aplicarFiltrosYOrden);
+
+// ============================================
+// INICIO
+// ============================================
+document.addEventListener('DOMContentLoaded', cargarJuegos);
