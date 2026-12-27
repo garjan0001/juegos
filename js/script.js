@@ -283,13 +283,13 @@ function renderizarJuegos() {
                 <div class="game-region">🌍 ${escapeHtml(juego.region || 'Sin región')}</div>
                 ${estadoMostrar ? `<div class="game-estado">${estadoMostrar}</div>` : ''}
                 
-                <!-- Botón para ver precio en eBay -->
-                <a href="https://www.ebay.es/sch/i.html?_nkw=${encodeURIComponent(juego.titulo + ' ' + (juego.plataforma || ''))}&LH_Sold=1&LH_Complete=1" 
-                   target="_blank" 
-                   rel="noopener noreferrer" 
+                <!-- Botón para ver precio en Retro Index -->
+                <a href="${juego.retroindex_url || 'https://retroindex.es/?q=' + encodeURIComponent(juego.titulo + ' ' + (juego.plataforma || ''))}"
+                   target="_blank"
+                   rel="noopener noreferrer"
                    class="btn-precio"
                    onclick="event.stopPropagation();">
-                   🏷️ Ver en eBay (Vendidos)
+                   🏷️ Ver en Retro Index
                 </a>
 
                 <!-- NUEVO: Botón para buscar en Wallapop -->
