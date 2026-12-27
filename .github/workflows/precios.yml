@@ -1,35 +1,40 @@
-name: Actualizar precios de la colección
+name: Actualizar precios (Retro Index)
 
 on:
   schedule:
-    # Se ejecuta cada lunes a las 04:00 UTC
-    - cron: '0 4 * * 1'
-  workflow_dispatch: # Permite ejecutarlo manualmente desde GitHub
+    # Lunes 06:00 UTC (07:00 en España en invierno, 08:00 en verano)
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'prueba = un juego, no escribe; completo = toda la colección'
+        type: choice
+        options:
+          - prueba
+          - completo
+        default: prueba
 
 permissions:
   contents: write
 
 jobs:
-  actualizar-precios:
+  precios:
     runs-on: ubuntu-latest
     steps:
-      - name: Descargar repositorio
-        uses: actions/checkout@v4
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
-
-      - name: Instalar dependencias
-        run: pip install requests beautifulsoup4
-
-      - name: Ejecutar script de precios
-        run: python actualizar_precios.py
-
-      - name: Guardar cambios en juegos.json
+          python-version: '3.12'
+      - name: Actualizar precios desde Retro Index
+        env:
+          RETROINDEX_API_KEY: ${{ secrets.RETROINDEX_API_KEY }}
+          RETROINDEX_MODO: ${{ github.event_name == 'schedule' && 'completo' || inputs.modo }}
+        run: python actualizar_precios_retroindex.py
+      - name: Guardar cambios
+        if: github.event_name == 'schedule' || inputs.modo == 'completo'
         run: |
-          git config --local user.email "github-actions[bot]@://github.com"
-          git config --local user.name "github-actions[bot]"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/juegos.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "🤖 Actualización automática de precios" && git push)
+          git diff --cached --quiet || git commit -m "Precios actualizados desde Retro Index"
+          git push
