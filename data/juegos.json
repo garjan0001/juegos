@@ -16,7 +16,12 @@
       "images/ps1/Gran-Turismo-back.jpeg",
       "images/ps1/Gran-Turismo-side.jpeg"
     ],
-    "precio": 14.89
+    "precio": 50.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps1/gran-turismo"
   },
   {
     "id": 2,
@@ -35,7 +40,12 @@
       "images/ps1/NHL_2000-back-.jpeg",
       "images/ps1/NHL_2000-side-.jpeg"
     ],
-    "precio": 3.89
+    "precio": 11.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps1/nhl-2000"
   },
   {
     "id": 3,
@@ -72,7 +82,12 @@
       "images/ps1/Time_Crisis-back-.jpeg",
       "images/ps1/Time_Crisis-side-.jpeg"
     ],
-    "precio": 11.91
+    "precio": 33.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps1/time-crisis"
   },
   {
     "id": 5,
@@ -110,7 +125,12 @@
       "images/ps1/Time_Crisis_Project_Titan-back-.jpeg",
       "images/ps1/Time_Crisis_Project_Titan-side-.jpeg"
     ],
-    "precio": 13.35
+    "precio": 27.6,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps1/time-crisis-project-titan"
   },
   {
     "id": 7,
@@ -146,7 +166,12 @@
       "images/ps1/Point_Bank-inside-.jpeg",
       "images/ps1/Point_Bank-back.jpeg"
     ],
-    "precio": 20.76
+    "precio": 36.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps1/point-blank"
   },
   {
     "id": 9,
@@ -165,7 +190,12 @@
       "images/ps1/Xmen_2-back-.jpeg",
       "images/ps1/Xmen_2-side-.jpeg"
     ],
-    "precio": 11.08
+    "precio": 26.98,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "estimado",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps1/x-men-mutant-academy-2"
   },
   {
     "id": 10,
@@ -201,7 +231,12 @@
       "images/ps1/Soulblade-back-.jpeg",
       "images/ps1/Soulblade-side-.jpeg"
     ],
-    "precio": 22.03
+    "precio": 52.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps1/soul-blade"
   },
   {
     "id": 12,
@@ -221,7 +256,12 @@
       "images/ps1/FFVII-back.jpeg",
       "images/ps1/FFVII-side.jpeg"
     ],
-    "precio": 23.49
+    "precio": 87.48,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps1/final-fantasy-vii"
   },
   {
     "id": 13,
@@ -239,7 +279,12 @@
       "images/ps1/AIR_COMBAT-inside.jpeg",
       "images/ps1/AIR_COMBAT-back.jpeg"
     ],
-    "precio": 5.72
+    "precio": 49.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps1/air-combat"
   },
   {
     "id": 14,
@@ -258,7 +303,12 @@
       "images/ps1/TEKKEN3-back.jpeg",
       "images/ps1/TEKKEN3-side.jpeg"
     ],
-    "precio": 19.15
+    "precio": 72.99,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps1/tekken-3"
   },
   {
     "id": 15,
@@ -278,7 +328,12 @@
       "images/ps1/FFIX-back.jpeg",
       "images/ps1/FFIX-side.jpeg"
     ],
-    "precio": 31.25
+    "precio": 120.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps1/final-fantasy-ix"
   },
   {
     "id": 16,
@@ -296,7 +351,12 @@
       "images/ps1/FF_Anthology-inside.jpeg",
       "images/ps1/FF_Anthology-back.jpeg"
     ],
-    "precio": 28.32
+    "precio": 99.95,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps1/final-fantasy-anthology-ps1-pal-espana"
   },
   {
     "id": 17,
@@ -314,7 +374,12 @@
       "images/ps1/FF_Origins-inside.jpeg",
       "images/ps1/FF_Origins-back.jpeg"
     ],
-    "precio": 49.0
+    "precio": 85.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "estimado",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps1/final-fantasy-origins"
   },
   {
     "id": 18,
@@ -350,7 +415,12 @@
       "images/ps1/tombraider3-back.jpeg",
       "images/ps1/tombraider3-side.jpeg"
     ],
-    "precio": 10.55
+    "precio": 22.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps1/tomb-raider-iii"
   },
   {
     "id": 20,
@@ -369,7 +439,12 @@
       "images/ps1/tombraider2-back.jpeg",
       "images/ps1/tombraider2-side.jpeg"
     ],
-    "precio": 7.76
+    "precio": 20.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps1/tomb-raider-ii"
   },
   {
     "id": 21,
@@ -388,7 +463,12 @@
       "images/ps1/tombraider-back.jpeg",
       "images/ps1/tombraider-side.jpeg"
     ],
-    "precio": 6.04
+    "precio": 50.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps1/tomb-raider"
   },
   {
     "id": 101,
@@ -406,7 +486,12 @@
       "images/ps2/187_ride_or_die-inside.JPEG",
       "images/ps2/187_ride_or_die-back.JPEG"
     ],
-    "precio": 8.87
+    "precio": 9.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/187-ride-or-die"
   },
   {
     "id": 102,
@@ -424,7 +509,12 @@
       "images/ps2/Eigteen_wheeler-inside.jpeg",
       "images/ps2/Eigteen_wheeler-back.jpeg"
     ],
-    "precio": 4.65
+    "precio": 18.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/18-wheeler-american-pro-trucker"
   },
   {
     "id": 103,
@@ -441,7 +531,12 @@
       "images/ps2/CAll_of_Duty_World_at_War.jpg",
       "images/ps2/CAll_of_Duty_World_at_War-back.JPEG"
     ],
-    "precio": 9.83
+    "precio": 9.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/call-of-duty-world-at-war"
   },
   {
     "id": 104,
@@ -495,7 +590,12 @@
       "images/ps2/Crazy_taxi-inside.JPEG",
       "images/ps2/Crazy_taxi-back.JPEG"
     ],
-    "precio": 8.55
+    "precio": 11.9,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/crazy-taxi"
   },
   {
     "id": 107,
@@ -513,7 +613,12 @@
       "images/ps2/DOA2-back.JPEG",
       "images/ps2/DOA2-back.JPEG"
     ],
-    "precio": 8.35
+    "precio": 12.15,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/dead-or-alive-2"
   },
   {
     "id": 108,
@@ -549,7 +654,12 @@
       "images/ps2/Dogs_life-INSIDE.JPEG",
       "images/ps2/Dogs_life-BACK.JPEG"
     ],
-    "precio": 5.0
+    "precio": 12.58,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/dogs-life"
   },
   {
     "id": 110,
@@ -585,7 +695,12 @@
       "images/ps2/extermination-inside.JPEG",
       "images/ps2/extermination-bacck.JPEG"
     ],
-    "precio": 11.7
+    "precio": 18.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/extermination"
   },
   {
     "id": 112,
@@ -621,7 +736,12 @@
       "images/ps2/fifa11-inside.JPEG",
       "images/ps2/fifa11-back.JPEG"
     ],
-    "precio": 7.97
+    "precio": 4.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/fifa-11"
   },
   {
     "id": 114,
@@ -639,7 +759,12 @@
       "images/ps2/FFX-inside.JPEG",
       "images/ps2/FFX-back.JPEG"
     ],
-    "precio": 10.52
+    "precio": 15.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/final-fantasy-x"
   },
   {
     "id": 115,
@@ -657,7 +782,12 @@
       "images/ps2/FFX2-inside.JPEG",
       "images/ps2/FFX2-back.JPEG"
     ],
-    "precio": 9.0
+    "precio": 11.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/final-fantasy-x-2"
   },
   {
     "id": 116,
@@ -675,7 +805,12 @@
       "images/ps2/FFXII-inside.JPEG",
       "images/ps2/FFXII-back.JPEG"
     ],
-    "precio": 5.09
+    "precio": 10.8,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/final-fantasy-xii"
   },
   {
     "id": 117,
@@ -711,7 +846,12 @@
       "images/ps2/GT3-inside.JPEG",
       "images/ps2/GT3-back.JPEG"
     ],
-    "precio": 4.19
+    "precio": 8.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/gran-turismo-3"
   },
   {
     "id": 119,
@@ -729,7 +869,12 @@
       "images/ps2/GT4-inside.JPEG",
       "images/ps2/GT4-back.JPEG"
     ],
-    "precio": 13.79
+    "precio": 9.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/gran-turismo-4"
   },
   {
     "id": 120,
@@ -747,7 +892,12 @@
       "images/ps2/GTA-inside.JPEG",
       "images/ps2/GTA-back.JPEG"
     ],
-    "precio": 18.39
+    "precio": 18.9,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/grand-theft-auto-san-andreas"
   },
   {
     "id": 121,
@@ -783,7 +933,12 @@
       "images/ps2/lego-starwar-inside.JPEG",
       "images/ps2/lego-starwar-back.JPEG"
     ],
-    "precio": 8.75
+    "precio": 6.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/lego-star-wars"
   },
   {
     "id": 123,
@@ -819,7 +974,12 @@
       "images/ps2/logo-indi-inside.JPEG",
       "images/ps2/lego-indi-back.JPEG"
     ],
-    "precio": 5.88
+    "precio": 15.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/lego-indiana-jones-the-original-adventures"
   },
   {
     "id": 125,
@@ -891,7 +1051,12 @@
       "images/ps2/MRGolf-inside.JPEG",
       "images/ps2/MRGolf-back.JPEG"
     ],
-    "precio": 3.8
+    "precio": 8.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "estimado",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/mr-golf"
   },
   {
     "id": 129,
@@ -963,7 +1128,12 @@
       "images/ps2/prorally-inside.JPEG",
       "images/ps2/prorally-back.JPEG"
     ],
-    "precio": 6.44
+    "precio": 8.1,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/pro-rally-2002"
   },
   {
     "id": 133,
@@ -981,7 +1151,12 @@
       "images/ps2/motogp4-inside.JPEG",
       "images/ps2/motogp4-back.JPEG"
     ],
-    "precio": 6.35
+    "precio": 4.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/moto-gp-4"
   },
   {
     "id": 134,
@@ -999,7 +1174,12 @@
       "images/ps2/rayman_rabbids-inside.JPEG",
       "images/ps2/rayman_rabbids-back.JPEG"
     ],
-    "precio": 6.12
+    "precio": 5.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/rayman-raving-rabbids"
   },
   {
     "id": 135,
@@ -1053,7 +1233,12 @@
       "images/ps2/rayman_M-inside.JPEG",
       "images/ps2/rayman_M-back.JPEG"
     ],
-    "precio": 3.65
+    "precio": 10.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/rayman-m"
   },
   {
     "id": 139,
@@ -1107,7 +1292,12 @@
       "images/ps2/SXR-inside.JPEG",
       "images/ps2/SXR-back.JPEG"
     ],
-    "precio": 8.22
+    "precio": 9.4,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "estimado",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/sxr-snow-x-racing"
   },
   {
     "id": 142,
@@ -1143,7 +1333,12 @@
       "images/ps2/snooker-inside.JPEG",
       "images/ps2/snooker-back.JPEG"
     ],
-    "precio": 4.65
+    "precio": 4.55,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "estimado",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/world-championship-snooker-2002"
   },
   {
     "id": 144,
@@ -1251,7 +1446,12 @@
       "images/ps2/Speed_RAcer-inside.JPEG",
       "images/ps2/Speed_RAcer-back.JPEG"
     ],
-    "precio": 14.28
+    "precio": 10.8,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/speed-racer"
   },
   {
     "id": 150,
@@ -1269,7 +1469,12 @@
       "images/ps2/StarWArs_Battlefront-inside.JPEG",
       "images/ps2/SW_battle-back.JPEG"
     ],
-    "precio": 12.02
+    "precio": 10.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/star-wars-battlefront"
   },
   {
     "id": 151,
@@ -1323,7 +1528,12 @@
       "images/ps2/super_bust-inside.JPEG",
       "images/ps2/super_bust-back.JPEG"
     ],
-    "precio": 5.54
+    "precio": 8.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "estimado",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/super-bust-a-move"
   },
   {
     "id": 154,
@@ -1359,7 +1569,12 @@
       "images/ps2/Tekken4-inside.JPEG",
       "images/ps2/Tekken4-back.JPEG"
     ],
-    "precio": 8.0
+    "precio": 13.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/tekken-4"
   },
   {
     "id": 156,
@@ -1395,7 +1610,12 @@
       "images/ps2/the_bouncer-inside.JPEG",
       "images/ps2/the_bouncer-back.JPEG"
     ],
-    "precio": 16.16
+    "precio": 30.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/bouncer"
   },
   {
     "id": 158,
@@ -1413,7 +1633,12 @@
       "images/ps2/Disney_think_fast-inside.JPEG",
       "images/ps2/Disney_think_fast-back.JPEG"
     ],
-    "precio": 10.69
+    "precio": 9.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/disney-think-fast"
   },
   {
     "id": 159,
@@ -1467,7 +1692,12 @@
       "images/ps2/homerun-inside.JPEG",
       "images/ps2/homerun-back.JPEG"
     ],
-    "precio": 4.84
+    "precio": 9.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/homerun"
   },
   {
     "id": 162,
@@ -1521,7 +1751,12 @@
       "images/ps2/lotus-inside.JPEG",
       "images/ps2/lotus-back.JPEG"
     ],
-    "precio": 6.42
+    "precio": 8.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/lotus-challenge"
   },
   {
     "id": 165,
@@ -1539,7 +1774,12 @@
       "images/ps2/SingStar-inside.JPEG",
       "images/ps2/SingStar-back.JPEG"
     ],
-    "precio": 10.1
+    "precio": 4.2,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/singstar"
   },
   {
     "id": 166,
@@ -1557,7 +1797,12 @@
       "images/ps2/SingStarRocks-inside.JPEG",
       "images/ps2/SingStarRocks-back.JPEG"
     ],
-    "precio": 5.24
+    "precio": 5.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/singstar-rocks"
   },
   {
     "id": 167,
@@ -1592,7 +1837,12 @@
       "images/ps2/FIFA08.JPEG",
       "images/ps2/FIFA08-back.JPEG"
     ],
-    "precio": 3.6
+    "precio": 5.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/fifa-08"
   },
   {
     "id": 169,
@@ -1610,7 +1860,12 @@
       "images/ps2/FIFA13-inside.JPEG",
       "images/ps2/FIFA13-back.JPEG"
     ],
-    "precio": 16.19
+    "precio": 10.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/fifa-13"
   },
   {
     "id": 170,
@@ -1646,7 +1901,12 @@
       "images/ps2/MOHrising-inside.JPEG",
       "images/ps2/MOHrising-back.JPEG"
     ],
-    "precio": 4.12
+    "precio": 7.25,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/medal-of-honor-rising-sun"
   },
   {
     "id": 172,
@@ -1682,7 +1942,12 @@
       "images/ps2/PES5-inside.JPEG",
       "images/ps2/PES5-back.JPEG"
     ],
-    "precio": 3.14
+    "precio": 4.1,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/pro-evolution-soccer-5"
   },
   {
     "id": 174,
@@ -1700,7 +1965,12 @@
       "images/ps2/PES6-inside.JPEG",
       "images/ps2/PES6-back.JPEG"
     ],
-    "precio": 8.89
+    "precio": 9.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/pro-evolution-soccer-6-ps2-konami"
   },
   {
     "id": 175,
@@ -1772,7 +2042,12 @@
       "images/ps2/RedDeadRevolver-inside.JPEG",
       "images/ps2/RedDeadRevolver-back.JPEG"
     ],
-    "precio": 15.56
+    "precio": 30.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/red-dead-revolver"
   },
   {
     "id": 179,
@@ -1808,7 +2083,12 @@
       "images/ps2/SMART_TENNIS-inside.JPEG",
       "images/ps2/SMART_TENNIS-back.JPEG"
     ],
-    "precio": 5.19
+    "precio": 4.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/smash-court-tennis-pro-tournament-2"
   },
   {
     "id": 181,
@@ -1826,7 +2106,12 @@
       "images/ps2/wolfestein-inside.JPEG",
       "images/ps2/wolfestein-back.JPEG"
     ],
-    "precio": 16.07
+    "precio": 13.61,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/return-to-castle-wolfenstein-operation-resurrection"
   },
   {
     "id": 182,
@@ -1844,7 +2129,12 @@
       "images/ps2/WWIIsolider-inside.JPEG",
       "images/ps2/WWIIsolider-back.JPEG"
     ],
-    "precio": 4.33
+    "precio": 10.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps2/wwii-soldier"
   },
   {
     "id": 201,
@@ -1862,7 +2152,12 @@
       "images/xbox360/call_of_duty_modern-inside.JPEG",
       "images/xbox360/call_of_duty_modern-back.JPEG"
     ],
-    "precio": 8.48
+    "precio": 5.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/call-of-duty-modern-warfare-4"
   },
   {
     "id": 202,
@@ -1880,7 +2175,12 @@
       "images/xbox360/gear_of_war-inside.JPEG",
       "images/xbox360/gear_of_war-back.JPEG"
     ],
-    "precio": 6.5
+    "precio": 7.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/xbox360/gears-of-war"
   },
   {
     "id": 203,
@@ -1898,7 +2198,12 @@
       "images/xbox360/Kinect Adeventures-inside.JPEG",
       "images/xbox360/Kinect Adeventures-back.JPEG"
     ],
-    "precio": 2.7
+    "precio": 5.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/xbox360/kinect-adventures"
   },
   {
     "id": 301,
@@ -1952,7 +2257,12 @@
       "images/ps3/FFXIII-inside.JPEG",
       "images/ps3/FFXIII-back.JPEG"
     ],
-    "precio": 6.83
+    "precio": 10.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/final-fantasy-xiii"
   },
   {
     "id": 304,
@@ -1970,7 +2280,12 @@
       "images/ps3/God_of_war_ascension-inside.JPEG",
       "images/ps3/God_of_war_ascension-back.JPEG"
     ],
-    "precio": 15.99
+    "precio": 25.65,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/god-of-war-ascension"
   },
   {
     "id": 305,
@@ -2026,7 +2341,12 @@
       "images/ps3/NBA2k8-inside.JPEG",
       "images/ps3/NBA2k8-back.JPEG"
     ],
-    "precio": 4.74
+    "precio": 3.4,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/nba-2k8"
   },
   {
     "id": 308,
@@ -2044,7 +2364,12 @@
       "images/ps3/Resistance-inside.JPEG",
       "images/ps3/Resistance-back.JPEG"
     ],
-    "precio": 7.02
+    "precio": 6.75,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/resistance-fall-of-man"
   },
   {
     "id": 309,
@@ -2062,7 +2387,12 @@
       "images/ps3/Socom_confrontation-inside.JPEG",
       "images/ps3/Socom_confrontation-back.JPEG"
     ],
-    "precio": 4.68
+    "precio": 4.3,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/socom-confrontation"
   },
   {
     "id": 310,
@@ -2080,7 +2410,12 @@
       "images/ps3/Bayonetta-inside.JPEG",
       "images/ps3/Bayonetta-back.JPEG"
     ],
-    "precio": 7.63
+    "precio": 13.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/bayonetta"
   },
   {
     "id": 311,
@@ -2098,7 +2433,12 @@
       "images/ps3/blazing_angels-inside.JPEG",
       "images/ps3/blazing_angels-back.JPEG"
     ],
-    "precio": 5.09
+    "precio": 9.95,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/blazing-angels-squadrons-of-wwii"
   },
   {
     "id": 312,
@@ -2134,7 +2474,12 @@
       "images/ps3/FIFA10-inside.JPEG",
       "images/ps3/FIFA10-back.JPEG"
     ],
-    "precio": 3.21
+    "precio": 4.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/fifa-10"
   },
   {
     "id": 314,
@@ -2170,7 +2515,12 @@
       "images/ps3/heavenly_sword-inside.JPEG",
       "images/ps3/heavenly_sword-back.JPEG"
     ],
-    "precio": 10.53
+    "precio": 9.32,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/heavenly-sword"
   },
   {
     "id": 316,
@@ -2188,7 +2538,12 @@
       "images/ps3/heavy_rain-inside.JPEG",
       "images/ps3/heavy_rain-back.JPEG"
     ],
-    "precio": 6.56
+    "precio": 10.95,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/heavy-rain"
   },
   {
     "id": 317,
@@ -2224,7 +2579,12 @@
       "images/ps3/killzone2-inside.JPEG",
       "images/ps3/killzone2-back.JPEG"
     ],
-    "precio": 5.36
+    "precio": 5.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/killzone-2"
   },
   {
     "id": 319,
@@ -2242,7 +2602,12 @@
       "images/ps3/killzone3-inside.JPEG",
       "images/ps3/killzone3-back.JPEG"
     ],
-    "precio": 5.72
+    "precio": 5.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/killzone-3"
   },
   {
     "id": 320,
@@ -2260,7 +2625,12 @@
       "images/ps3/lollipop_chainsaw-inside.JPEG",
       "images/ps3/lollipop_chainsaw-back.JPEG"
     ],
-    "precio": 52.16
+    "precio": 72.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/lollipop-chainsaw"
   },
   {
     "id": 321,
@@ -2278,7 +2648,12 @@
       "images/ps3/metal_gear4-inside.JPEG",
       "images/ps3/metal_gear4-back.JPEG"
     ],
-    "precio": 8.82
+    "precio": 12.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/metal-gear-solid-4-guns-of"
   },
   {
     "id": 322,
@@ -2296,7 +2671,12 @@
       "images/ps3/socom_special_forces-inside.JPEG",
       "images/ps3/socom_special_forces-back.JPEG"
     ],
-    "precio": 8.34
+    "precio": 7.4,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/socom-special-forces"
   },
   {
     "id": 323,
@@ -2314,7 +2694,12 @@
       "images/ps3/Resistance2-insie.JPEG",
       "images/ps3/Resistance2-back.JPEG"
     ],
-    "precio": 5.73
+    "precio": 10.68,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/resistance-2"
   },
   {
     "id": 324,
@@ -2332,7 +2717,12 @@
       "images/ps3/stunman_ignition-inside.JPEG",
       "images/ps3/stunman_ignition-back.JPEG"
     ],
-    "precio": 5.56
+    "precio": 9.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/stuntman-ignition"
   },
   {
     "id": 325,
@@ -2350,7 +2740,12 @@
       "images/ps3/uncharted-inside.JPEG",
       "images/ps3/uncharted-back.JPEG"
     ],
-    "precio": 6.0
+    "precio": 7.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/uncharted-drake-s-fortune"
   },
   {
     "id": 326,
@@ -2368,7 +2763,12 @@
       "images/ps3/uncharted2-inside.JPEG",
       "images/ps3/uncharted2-back.JPEG"
     ],
-    "precio": 4.24
+    "precio": 6.75,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/uncharted-2"
   },
   {
     "id": 327,
@@ -2386,7 +2786,12 @@
       "images/ps3/uncharted3-inside.JPEG",
       "images/ps3/uncharted3-back.JPEG"
     ],
-    "precio": 6.0
+    "precio": 5.4,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/uncharted-3"
   },
   {
     "id": 328,
@@ -2420,7 +2825,12 @@
       "images/ps3/Resistance3-inside.JPEG",
       "images/ps3/Resistance3-back.JPEG"
     ],
-    "precio": 11.62
+    "precio": 14.9,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/resistance-3"
   },
   {
     "id": 330,
@@ -2435,7 +2845,12 @@
     "imagenes": [
       "images/ps3/GT6.JPG"
     ],
-    "precio": 8.29
+    "precio": 7.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/gran-turismo-6"
   },
   {
     "id": 331,
@@ -2453,7 +2868,12 @@
       "images/ps3/SingStarPOP2009-inside.JPEG",
       "images/ps3/SingStarPOP2009-back.JPEG"
     ],
-    "precio": 6.75
+    "precio": 9.43,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/singstar-pop-edition"
   },
   {
     "id": 332,
@@ -2471,7 +2891,12 @@
       "images/ps3/RedDeadRendemtion-inside.JPEG",
       "images/ps3/RedDeadRendemtion-back.JPEG"
     ],
-    "precio": 4.63
+    "precio": 11.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/red-dead-redemption-ps3-rockstar-games"
   },
   {
     "id": 333,
@@ -2507,7 +2932,12 @@
       "images/ps3/sleepingdogs-inside.JPEG",
       "images/ps3/sleepingdogs-back.JPEG"
     ],
-    "precio": 4.43
+    "precio": 9.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/sleeping-dogs"
   },
   {
     "id": 335,
@@ -2525,7 +2955,12 @@
       "images/ps3/Singularity-inside.JPEG",
       "images/ps3/Singularity-back.JPEG"
     ],
-    "precio": 11.18
+    "precio": 25.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/singularity"
   },
   {
     "id": 336,
@@ -2543,7 +2978,12 @@
       "images/ps3/Syndicate-inside.JPEG",
       "images/ps3/Syndicate-back.JPEG"
     ],
-    "precio": 6.49
+    "precio": 15.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/syndicate"
   },
   {
     "id": 337,
@@ -2561,7 +3001,12 @@
       "images/ps3/MirrorsEdge-inside.JPEG",
       "images/ps3/MirrorsEdge-back.JPEG"
     ],
-    "precio": 5.0
+    "precio": 7.1,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/mirror-s-edge"
   },
   {
     "id": 337,
@@ -2579,7 +3024,12 @@
       "images/ps3/MassEffect2-inside.JPEG",
       "images/ps3/MassEffect2-back.JPEG"
     ],
-    "precio": 4.9
+    "precio": 5.2,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/mass-effect-2"
   },
   {
     "id": 338,
@@ -2597,7 +3047,12 @@
       "images/ps3/CallDutyBlackOps-inside.JPEG",
       "images/ps3/CallDutyBlackOps-back.JPEG"
     ],
-    "precio": 4.75
+    "precio": 5.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/call-of-duty-black-ops"
   },
   {
     "id": 339,
@@ -2615,7 +3070,12 @@
       "images/ps3/EnemyFront-inside.JPEG",
       "images/ps3/EnemyFront-back.JPEG"
     ],
-    "precio": 10.76
+    "precio": 9.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/enemy-front"
   },
   {
     "id": 340,
@@ -2633,7 +3093,12 @@
       "images/ps3/SombrasMordOr-inside.JPEG",
       "images/ps3/SombrasMordOr-back.JPEG"
     ],
-    "precio": 7.97
+    "precio": 9.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/middle-earth-shadow-of-mordor"
   },
   {
     "id": 341,
@@ -2651,7 +3116,12 @@
       "images/ps3/DeadSpace-inside.JPEG",
       "images/ps3/DeadSpace-back.JPEG"
     ],
-    "precio": 8.92
+    "precio": 11.7,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/dead-space"
   },
   {
     "id": 342,
@@ -2705,7 +3175,12 @@
       "images/ps3/specops-inside.JPEG",
       "images/ps3/specops-back.JPEG"
     ],
-    "precio": 23.81
+    "precio": 40.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps3/spec-ops-line-ps3-pal-espana"
   },
   {
     "id": 345,
@@ -2741,7 +3216,12 @@
       "images/ps4/BloodStained-inside.JPEG",
       "images/ps4/BloodStained-back.JPEG"
     ],
-    "precio": 15.12
+    "precio": 27.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/bloodstained-ritual-of-the-night"
   },
   {
     "id": 402,
@@ -2777,7 +3257,12 @@
       "images/ps4/ghost_tsushima-inside.JPEG",
       "images/ps4/ghost_tsushima-back.JPEG"
     ],
-    "precio": 16.13
+    "precio": 19.87,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/ghost-of-tsushima"
   },
   {
     "id": 404,
@@ -2794,7 +3279,12 @@
       "images/ps4/Hades.JPEG",
       "images/ps4/Hades-back.JPEG"
     ],
-    "precio": 11.72
+    "precio": 36.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/hades"
   },
   {
     "id": 405,
@@ -2812,7 +3302,12 @@
       "images/ps4/SW_battle-inside.JPEG",
       "images/ps4/SW_battle-back.JPEG"
     ],
-    "precio": 6.58
+    "precio": 4.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/star-wars-battlefront"
   },
   {
     "id": 406,
@@ -2828,7 +3323,12 @@
     "imagenes": [
       "images/ps4/Starklink.jpg"
     ],
-    "precio": 7.48
+    "precio": 9.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/starlink-battle-for-atlas-starter-pack"
   },
   {
     "id": 407,
@@ -2845,7 +3345,12 @@
       "images/ps4/Cyberounk2077.JPEG",
       "images/ps4/Cyberounk2077-back.JPEG"
     ],
-    "precio": 15.52
+    "precio": 47.45,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/cyberpunk-2077"
   },
   {
     "id": 408,
@@ -2862,7 +3367,12 @@
       "images/ps4/dredge.JPEG",
       "images/ps4/Dredge-BACK.JPEG"
     ],
-    "precio": 17.22
+    "precio": 57.18,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo (sin dato de precintado)",
+    "precio_tipo": "estimado",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/dredge-deluxe-edition"
   },
   {
     "id": 409,
@@ -2879,7 +3389,12 @@
       "images/ps4/driveclub.JPEG",
       "images/ps4/DriveClub-back.JPEG"
     ],
-    "precio": 7.81
+    "precio": 6.1,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/driveclub-ps4-playstation-4-carreras"
   },
   {
     "id": 410,
@@ -2914,7 +3429,12 @@
       "images/ps4/GT7-inside.JPEG",
       "images/ps4/GT-back.JPEG"
     ],
-    "precio": 26.36
+    "precio": 26.6,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/grand-turismo-7"
   },
   {
     "id": 412,
@@ -2932,7 +3452,12 @@
       "images/ps4/GTsport-inside.JPEG",
       "images/ps4/GTsport-back.JPEG"
     ],
-    "precio": 6.27
+    "precio": 8.4,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/gran-turismo-sport"
   },
   {
     "id": 413,
@@ -2966,7 +3491,12 @@
       "images/ps4/hollow_knight.JPEG",
       "images/ps4/Hollow_knight-back.JPEG"
     ],
-    "precio": 20.99
+    "precio": 23.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/hollow-knight"
   },
   {
     "id": 415,
@@ -2984,7 +3514,12 @@
       "images/ps4/SW_Jedi_fallen-inside.JPEG",
       "images/ps4/SW_Jedi_fallen-back.JPEG"
     ],
-    "precio": 4.51
+    "precio": 9.7,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/star-wars-jedi-fallen-order"
   },
   {
     "id": 417,
@@ -3002,7 +3537,12 @@
       "images/ps4/The_evil_whithin-inside.JPEG",
       "images/ps4/The_evil_whithin-back.JPEG"
     ],
-    "precio": 10.21
+    "precio": 15.1,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/evil-within"
   },
   {
     "id": 418,
@@ -3020,7 +3560,12 @@
       "images/ps4/The_evil_whithin2-inside.JPEG",
       "images/ps4/The_evil_whithin2-back.JPEG"
     ],
-    "precio": 8.24
+    "precio": 13.2,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/evil-within-2"
   },
   {
     "id": 419,
@@ -3068,7 +3613,12 @@
       "images/ps4/Lego_Marvel-inside.JPEG",
       "images/ps4/Lego_Marvel-back.JPEG"
     ],
-    "precio": 6.72
+    "precio": 8.95,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/lego-marvel-super-heroes"
   },
   {
     "id": 422,
@@ -3101,7 +3651,12 @@
     "imagenes": [
       "images/ps4/red_dead_revolver2.JPG"
     ],
-    "precio": 12.05
+    "precio": 14.67,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/red-dead-redemption-2"
   },
   {
     "id": 424,
@@ -3131,7 +3686,12 @@
     "imagenes": [
       "images/ps4/god_of_war_ragna.JPG"
     ],
-    "precio": 19.93
+    "precio": 24.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/god-of-war-ragnarok"
   },
   {
     "id": 426,
@@ -3146,7 +3706,12 @@
     "imagenes": [
       "images/ps4/titanfall2.JPG"
     ],
-    "precio": 4.93
+    "precio": 9.4,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/titanfall-2"
   },
   {
     "id": 427,
@@ -3161,7 +3726,12 @@
     "imagenes": [
       "images/ps4/FFXV.JPG"
     ],
-    "precio": 5.76
+    "precio": 8.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/final-fantasy-15"
   },
   {
     "id": 428,
@@ -3176,7 +3746,12 @@
     "imagenes": [
       "images/ps4/NBA2k15.JPG"
     ],
-    "precio": 5.04
+    "precio": 4.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/nba-2k15"
   },
   {
     "id": 429,
@@ -3238,7 +3813,12 @@
       "images/ps4/Metal_surv.JPEG",
       "images/ps4/Metal_surv-back.JPEG"
     ],
-    "precio": 7.31
+    "precio": 12.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/metal-gear-survive"
   },
   {
     "id": 433,
@@ -3256,7 +3836,12 @@
       "images/ps4/motoGp17-inside.JPEG",
       "images/ps4/motoGp17-back.JPEG"
     ],
-    "precio": 5.54
+    "precio": 5.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/motogp-17"
   },
   {
     "id": 434,
@@ -3274,7 +3859,12 @@
       "images/ps4/Nier_automata-inside.JPEG",
       "images/ps4/Nier_automata-back.JPEG"
     ],
-    "precio": 10.96
+    "precio": 14.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/nier-automata"
   },
   {
     "id": 435,
@@ -3291,7 +3881,12 @@
       "images/ps4/Nier-REp.JPEG",
       "images/ps4/Nier-REp-back.JPEG"
     ],
-    "precio": 20.0
+    "precio": 19.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/nier-replicant-ver-1-22474487139"
   },
   {
     "id": 436,
@@ -3308,7 +3903,12 @@
       "images/ps4/No_man_sky.JPEG",
       "images/ps4/No_man_sky-inside.JPEG"
     ],
-    "precio": 10.0
+    "precio": 13.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/no-man-s-sky"
   },
   {
     "id": 437,
@@ -3326,7 +3926,12 @@
       "images/ps4/Prey-back.JPEG",
       "images/ps4/Prey-inside.JPEG"
     ],
-    "precio": 10.64
+    "precio": 14.8,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/prey"
   },
   {
     "id": 438,
@@ -3343,7 +3948,12 @@
       "images/ps4/RE2_remake.JPEG",
       "images/ps4/RE2_remake-back.JPEG"
     ],
-    "precio": 10.92
+    "precio": 22.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/resident-evil-2"
   },
   {
     "id": 439,
@@ -3377,7 +3987,12 @@
       "images/ps4/RE5.JPEG",
       "images/ps4/RE5-back.JPEG"
     ],
-    "precio": 17.34
+    "precio": 19.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/resident-evil-5"
   },
   {
     "id": 441,
@@ -3394,7 +4009,12 @@
       "images/ps4/RE6.JPEG",
       "images/ps4/RE6-back.JPEG"
     ],
-    "precio": 12.76
+    "precio": 19.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/resident-evil-6"
   },
   {
     "id": 442,
@@ -3428,7 +4048,12 @@
       "images/ps4/RE_origi.JPEG",
       "images/ps4/RE_origi-back.JPEG"
     ],
-    "precio": 14.54
+    "precio": 17.1,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/resident-evil-origins-collection"
   },
   {
     "id": 444,
@@ -3462,7 +4087,12 @@
       "images/ps4/Tormented_souls.JPEG",
       "images/ps4/Tormented_souls-back.JPEG"
     ],
-    "precio": 11.18
+    "precio": 20.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/tormented-souls"
   },
   {
     "id": 446,
@@ -3497,7 +4127,12 @@
       "images/ps4/unmetal.JPEG",
       "images/ps4/UNMETAL-back.JPEG"
     ],
-    "precio": 37.97
+    "precio": 48.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/unmetal"
   },
   {
     "id": 448,
@@ -3515,7 +4150,12 @@
       "images/ps4/The_witcher3-inside.JPEG",
       "images/ps4/The_witcher3-back.JPEG"
     ],
-    "precio": 13.45
+    "precio": 15.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/witcher-3-wild-hunt"
   },
   {
     "id": 449,
@@ -3550,7 +4190,12 @@
       "images/ps4/song_of_horror-back-.JPEG",
       "images/ps4/song_of_horror-side-.JPEG"
     ],
-    "precio": 71.01
+    "precio": 58.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/song-of-horror"
   },
   {
     "id": 451,
@@ -3565,7 +4210,12 @@
     "imagenes": [
       "images/ps4/horizon_zero.JPG"
     ],
-    "precio": 5.7
+    "precio": 40.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "estimado",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/horizon-zero-dawn"
   },
   {
     "id": 452,
@@ -3582,7 +4232,12 @@
       "images/ps4/RE_Revelations.JPEG",
       "images/ps4/RE_Revelations-back.JPEG"
     ],
-    "precio": 19.76
+    "precio": 17.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/resident-evil-revelations"
   },
   {
     "id": 453,
@@ -3599,7 +4254,12 @@
       "images/ps4/RE_Revelations2.JPEG",
       "images/ps4/RE_Revelations2-back.JPEG"
     ],
-    "precio": 13.1
+    "precio": 16.99,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps4/resident-evil-revelations-2"
   },
   {
     "id": 454,
@@ -3635,7 +4295,12 @@
       "images/ps5/Martha_is_Dead-inside.JPEG",
       "images/ps5/Martha_is_Dead-back.JPEG"
     ],
-    "precio": 15.52
+    "precio": 16.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/martha-is-dead"
   },
   {
     "id": 502,
@@ -3670,7 +4335,12 @@
       "images/ps5/Residen_Evil4_Remake-inside.JPEG",
       "images/ps5/Residen_Evil4_Remake-back.JPEG"
     ],
-    "precio": 16.66
+    "precio": 20.77,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/resident-evil-4-remake"
   },
   {
     "id": 504,
@@ -3688,7 +4358,12 @@
       "images/ps5/Tormented_soul2-inside.JPEG",
       "images/ps5/Tormented_soul2-back.JPEG"
     ],
-    "precio": 22.43
+    "precio": 22.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/tormented-souls-ii"
   },
   {
     "id": 505,
@@ -3706,7 +4381,12 @@
       "images/ps5/FF_VII_Rebirth-inside.JPEG",
       "images/ps5/FF_VII_Rebirth-back.JPEG"
     ],
-    "precio": 17.49
+    "precio": 22.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/final-fantasy-vii-rebirth"
   },
   {
     "id": 506,
@@ -3724,7 +4404,12 @@
       "images/ps5/Ghost_of_Yotei-inside.JPEG",
       "images/ps5/Ghost_of_Yotei-back.JPEG"
     ],
-    "precio": 40.5
+    "precio": 40.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/ghost-of-yotei"
   },
   {
     "id": 507,
@@ -3742,7 +4427,12 @@
       "images/ps5/YAkuza_Like_a_Dragon_Infinite_Wealth-inside.JPEG",
       "images/ps5/YAkuza_Like_a_Dragon_Infinite_Wealthback.JPEG"
     ],
-    "precio": 23.59
+    "precio": 29.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/like-a-dragon-infinite-wealth"
   },
   {
     "id": 508,
@@ -3760,7 +4450,12 @@
       "images/ps5/FFXVI-inside.JPEG",
       "images/ps5/FFXVI-back.JPEG"
     ],
-    "precio": 14.75
+    "precio": 19.4,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/final-fantasy-xvi"
   },
   {
     "id": 509,
@@ -3777,7 +4472,12 @@
       "images/ps5/FFVII_Remake.JPEG",
       "images/ps5/FFVII_Remake-back.JPEG"
     ],
-    "precio": 26.28
+    "precio": 22.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/final-fantasy-vii-remake-intergrade"
   },
   {
     "id": 510,
@@ -3795,7 +4495,12 @@
       "images/ps5/Returnal-inside.JPEG",
       "images/ps5/Returnal-back.JPEG"
     ],
-    "precio": 18.57
+    "precio": 29.68,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/returnal"
   },
   {
     "id": 511,
@@ -3812,7 +4517,12 @@
       "images/ps5/The_Stanley_parable.JPEG",
       "images/ps5/The_Stanley_parable-back.JPEG"
     ],
-    "precio": 47.06
+    "precio": 71.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "estimado",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/the-stanley-parable-ultra-deluxe"
   },
   {
     "id": 512,
@@ -3846,7 +4556,12 @@
       "images/ps5/Stray.JPEG",
       "images/ps5/Stray-back.JPEG"
     ],
-    "precio": 21.91
+    "precio": 31.5,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/stray"
   },
   {
     "id": 514,
@@ -3863,7 +4578,12 @@
       "images/ps5/Horizon_Forbidden_West.JPEG",
       "images/ps5/Horizon_Forbidden_West-back.JPEG"
     ],
-    "precio": 15.01
+    "precio": 35.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/horizon-forbidden-west"
   },
   {
     "id": 515,
@@ -3880,7 +4600,12 @@
       "images/ps5/Hell_is_US.JPEG",
       "images/ps5/Hell_is_US-back.JPEG"
     ],
-    "precio": 14.46
+    "precio": 26.45,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/hell-is-us"
   },
   {
     "id": 516,
@@ -3934,7 +4659,12 @@
       "images/ps5/Jedi_suvirvor-insie.JPEG",
       "images/ps5/Jedi_suvirvor-back.JPEG"
     ],
-    "precio": 10.18
+    "precio": 14.09,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/star-wars-jedi-survivor"
   },
   {
     "id": 519,
@@ -3988,7 +4718,12 @@
       "images/ps5/Robocop_Rogue_city-inside.JPEG",
       "images/ps5/Robocop_Rogue_city-back.JPEG"
     ],
-    "precio": 20.23
+    "precio": 15.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/robocop-rogue-city"
   },
   {
     "id": 522,
@@ -4022,7 +4757,12 @@
       "images/ps5/Sea_of_Strars.JPEG",
       "images/ps5/Sea_of_Strars-back.JPEG"
     ],
-    "precio": 28.44
+    "precio": 32.01,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/sea-of-stars"
   },
   {
     "id": 525,
@@ -4039,7 +4779,12 @@
       "images/ps5/resident_evil_village.JPEG",
       "images/ps5/resident_evil_village-back.JPEG"
     ],
-    "precio": 13.23
+    "precio": 29.82,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/resident-evil-village"
   },
   {
     "id": 526,
@@ -4057,7 +4802,12 @@
       "images/ps5/Indiana_Jones_Gran_CIrculo-inside.JPEG",
       "images/ps5/Indiana_Jones_Gran_Circulo-back.JPEG"
     ],
-    "precio": 71.46
+    "precio": 73.98,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/indiana-jones-and-the-great-circle"
   },
   {
     "id": 527,
@@ -4074,7 +4824,12 @@
       "images/ps5/TheThauma.JPEG",
       "images/ps5/TheThauma-back.JPEG"
     ],
-    "precio": 18.16
+    "precio": 35.35,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "estimado",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/the-thaumaturge"
   },
   {
     "id": 528,
@@ -4091,7 +4846,12 @@
       "images/ps5/Skull_and_Bones.jpg",
       "images/ps5/Skull_and_Bones-back.jpg"
     ],
-    "precio": 8.34
+    "precio": 12.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/skull-and-bones"
   },
   {
     "id": 529,
@@ -4125,7 +4885,12 @@
       "images/ps5/PRAGMATA.JPEG",
       "images/ps5/PRAGMATA-back.JPEG"
     ],
-    "precio": 39.13
+    "precio": 51.99,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/pragmata"
   },
   {
     "id": 531,
@@ -4142,7 +4907,12 @@
       "images/ps5/TAPE.JPEG",
       "images/ps5/TAPE-back.JPEG"
     ],
-    "precio": 21.86
+    "precio": 16.2,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo (sin dato de precintado)",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/tape-unveil-the-memories"
   },
   {
     "id": 532,
@@ -4159,7 +4929,12 @@
       "images/ps5/Stellar_Blade.JPEG",
       "images/ps5/Stellar_Blade-back.JPEG"
     ],
-    "precio": 29.75
+    "precio": 32.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "completo",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/stellar-blade"
   },
   {
     "id": 533,
@@ -4193,7 +4968,12 @@
       "images/ps5/ff_resonance.jpg",
       "images/ps5/ff_resonance-back.jpg"
     ],
-    "precio": 39.33
+    "precio": 59.0,
+    "precio_fuente": "Retro Index",
+    "precio_estado": "precintado",
+    "precio_tipo": "medido",
+    "precio_actualizado": "2026-12-28",
+    "retroindex_url": "https://retroindex.es/ps5/final-fantasy-resonance"
   },
   {
     "id": 524,
